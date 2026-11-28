@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">日当たり確認の3手順</title>
+<desc id="d">用途地域と日影規制の指定、冬の現地確認、南側建物の将来変化を確認する。</desc>
+<rect width="400" height="596" rx="18" fill="#eef5ee"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#2e6b34">日当たり確認の3手順</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#8fbc94"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#2e6b34">規制の指定を確認</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">用途地域と日影規制の対象区域か</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">自治体の都市計画図で確認できる</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#4c9955" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#8fbc94"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#2e6b34">冬の影を現地で見る</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">冬至前後の午前と午後に訪問</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">影の届く範囲を写真に残す</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#4c9955" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#2e6b34"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">南側の将来変化を見る</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">空き地や平屋は建て替えに注意</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">建てられる高さの上限も確認</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">規制は影を出す建物への制限で、日照の保証ではありません。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：国土交通省「日影規制」制度案内・建築基準法</text>
+</g></svg>
