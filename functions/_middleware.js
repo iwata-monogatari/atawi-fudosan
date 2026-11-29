@@ -78,6 +78,12 @@ export async function onRequest(context) {
         if (updated !== href) element.setAttribute("href", updated);
       },
     })
+    // Company details are included once in the replacement footer.
+    .on(".fgo-company-info", {
+      element(element) {
+        element.remove();
+      },
+    })
     .on("footer", {
       element(element) {
         element.remove();

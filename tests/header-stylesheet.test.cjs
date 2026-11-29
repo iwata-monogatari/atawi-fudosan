@@ -30,6 +30,7 @@ test('HTML cache refresh changes only the matched stylesheet href and retains fo
   assert.deepEqual(changed,href.includes('/site-header.css')?[['href','/assets/site-header.css?v=20261030-text200']]:[]);
  }
  let removed=0;h.handlers.find(x=>x.selector==='footer').handler.element({remove:()=>removed++});assert.equal(removed,1);
+ let oldCompanyRemoved=0;h.handlers.find(x=>x.selector==='.fgo-company-info').handler.element({remove:()=>oldCompanyRemoved++});assert.equal(oldCompanyRemoved,1);
  let appended;h.handlers.find(x=>x.selector==='body').handler.element({append:(html,opts)=>appended={html,opts}});assert.equal(appended.html,'<footer class="fgo-global-footer-shell"><p>existing footer</p></footer>');assert.equal(appended.opts.html,true);
 });
 test('POST application API and other non-HTML responses bypass rewriting and footer fetch',async()=>{

@@ -1,0 +1,44 @@
+.fgo-services,.fgo-services *{box-sizing:border-box}
+.fgo-services{width:100%;max-width:none;margin:0;border:0;border-radius:0;text-align:left;font:16px/1.8 system-ui,sans-serif}
+.fgo-services .fgo-services__wrap{width:100%;margin-inline:auto;padding-inline:20px}
+.fgo-services p,.fgo-services h2,.fgo-services h3{letter-spacing:normal}
+.fgo-services{background:#102f4c;color:#fff;padding:56px 0 32px}
+.fgo-services .fgo-services__wrap{max-width:1120px}
+.fgo-services a{color:inherit}
+.fgo-services__intro{display:grid;grid-template-columns:minmax(0,1fr) 280px;align-items:center;gap:40px;margin-bottom:32px}
+.fgo-services .fgo-services__eyebrow{color:#ffd298;font-size:.9375rem;font-weight:700;letter-spacing:.06em;margin-bottom:12px}
+.fgo-services #footer-service-title{border:0;padding:0;margin:0 0 18px;color:#fff;font-size:clamp(1.5rem,3.4vw,2rem);font-weight:700;line-height:1.55}
+.fgo-services .fgo-services__lead{font-size:1rem;line-height:1.85;margin:0;color:#e0eaf2}
+.fgo-services__official{display:flex;flex-direction:column;gap:6px;border:1px solid #e8ad61;border-radius:12px;padding:22px 24px;text-decoration:none;background:#183e5d}
+.fgo-services__official>span{font-size:.875rem;color:#ffd298;font-weight:700}
+.fgo-services__official>strong{font-size:1.25rem;line-height:1.5}
+.fgo-services__official>small{font-size:.875rem;color:#e0eaf2}
+.fgo-services__services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fgo-service-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:24px;border:1px solid #496880;border-radius:12px;background:#1b405e;text-decoration:none;transition:background .15s,border-color .15s}
+.fgo-service-card__category{font-size:.875rem;line-height:1.5;font-weight:700;color:#ffcf91}
+.fgo-service-card>strong{font-size:1.125rem;line-height:1.6}
+.fgo-service-card__description{font-size:.9375rem;line-height:1.85;color:#e0eaf2}
+.fgo-services__official:hover,.fgo-service-card:hover{background:#27516f;border-color:#ffd298}
+.fgo-services__official:hover>strong,.fgo-service-card:hover>strong,.fgo-services__tools>a:hover>strong{text-decoration:underline;text-underline-offset:.25em}
+.fgo-services__tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:30px 0;margin:30px 0;border-block:1px solid #496880}
+.fgo-services__tools-heading h3{color:#fff;font-size:1.125rem;margin:0 0 8px}
+.fgo-services__tools-heading p{color:#cbdce9;font-size:.875rem;margin:0}
+.fgo-services__tools>a{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;text-decoration:none;border-left:2px solid #e8ad61;padding:4px 0 4px 18px}
+.fgo-services__tools>a>span{font-size:.875rem;color:#cbdce9}
+.fgo-services__tools>a>strong{font-size:1.125rem}
+.fgo-services__tools>a>small{font-size:.875rem;color:#e0eaf2}
+.fgo-services__company{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px;align-items:start}
+.fgo-services .fgo-services__company-name{font-size:1.125rem;font-weight:700;margin:0 0 10px}
+.fgo-services__company p{font-size:.875rem;color:#e0eaf2;margin:8px 0 0}
+.fgo-services__company-name a{text-decoration:none;color:#fff}
+.fgo-services__phone{display:inline-block;font-size:1.5rem;line-height:1.5;font-weight:700;text-decoration:none;letter-spacing:.025em}
+.fgo-services__company nav{display:flex;flex-direction:column;align-items:flex-start;gap:12px;font-size:.875rem}
+.fgo-services__legal{margin-top:28px;padding-top:22px;border-top:1px solid #496880;color:#cbdce9}
+.fgo-services__legal p,.fgo-services__legal small{font-size:.875rem;line-height:1.9}
+.fgo-services a:focus-visible{outline:3px solid #ffd298;outline-offset:5px}
+@media(max-width:900px){.fgo-services__intro{grid-template-columns:1fr;gap:24px}.fgo-services__official{max-width:440px}.fgo-services__services{grid-template-columns:repeat(2,minmax(0,1fr))}.fgo-services__tools{grid-template-columns:1fr 1fr}.fgo-services__tools-heading{grid-column:1/-1}.fgo-services__tools-heading h3 br{display:none}.fgo-services__company{grid-template-columns:1fr 1fr}.fgo-services__company nav{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;gap:16px 24px}}
+@media(max-width:560px){.fgo-services{padding-block:38px 30px}.fgo-services__intro{gap:22px;margin-bottom:24px}.fgo-services__lead br{display:none}.fgo-services__services{grid-template-columns:1fr;gap:12px}.fgo-service-card{padding:20px;gap:9px}.fgo-services__tools{grid-template-columns:1fr;gap:22px;margin-block:26px;padding-block:26px}.fgo-services__company{grid-template-columns:1fr;gap:22px}.fgo-services__company nav{flex-direction:column;gap:14px}.fgo-services__official{padding:20px}.fgo-services__legal{margin-top:24px}}
+@media(prefers-reduced-motion:reduce){.fgo-service-card{transition:none}}
+
+.fgo-services a{box-shadow:none}.fgo-services strong{font-weight:700}.fgo-services__tools{margin-bottom:0}
+@media print{.fgo-services{display:none!important}}
