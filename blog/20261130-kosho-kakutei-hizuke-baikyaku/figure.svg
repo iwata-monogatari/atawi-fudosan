@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">確定日付の取り方</title>
+<desc id="d">文書を作成し、公証役場で請求し、日付印の押印を受ける順に進む。</desc>
+<rect width="400" height="596" rx="18" fill="#fdf3e7"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#9a5b13">確定日付の取り方</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#dcb98a"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#9a5b13">文書を作成する</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">私署証書（覚書・合意書など）</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">署名または記名押印を整える</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#b57f36" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#dcb98a"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#9a5b13">公証役場で請求する</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">本人確認書類を持参する</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">手数料は公証人手数料令で定額</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#b57f36" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#9a5b13"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">日付印を受ける</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">その日に存在したことが証明される</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">内容の真偽は証明の対象外</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">公正証書とは別の制度で、内容の証明力は異なります。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：公証人法・日本公証人連合会の確定日付の案内</text>
+</g></svg>
