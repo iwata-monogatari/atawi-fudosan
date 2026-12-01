@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">建ぺい率と容積率の確認</title>
+<desc id="d">敷地面積に対する建築面積と延べ面積の割合を確認する。</desc>
+<rect width="400" height="596" rx="18" fill="#eef4f8"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1e5a7a">建ぺい率と容積率の確認</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#9dbfd2"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1e5a7a">2つの割合</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">建ぺい率＝建築面積÷敷地面積</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">容積率＝延べ面積÷敷地面積</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#4e7288" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#9dbfd2"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1e5a7a">制限が厳しくなる場合</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">前面道路が狭いと容積率が低下</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">防火地域などでは緩和や制限が変わる</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#4e7288" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1e5a7a"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">売却前の確認</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">用途地域と指定値を役所で確認</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">既存不適格かどうかを建築士へ相談</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">指定値は用途地域ごとに異なります。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：建築基準法・国土交通省の用途地域の案内</text>
+</g></svg>
