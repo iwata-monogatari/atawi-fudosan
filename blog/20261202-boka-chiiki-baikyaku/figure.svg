@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">防火地域・準防火地域の制限</title>
+<desc id="d">地域の指定により、建て替え時に求められる建物の性能が変わる。</desc>
+<rect width="400" height="596" rx="18" fill="#fdf1ec"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#a03d21">防火地域・準防火地域の制限</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#e0b3a4"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#a03d21">防火地域</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">原則として耐火建築物にする</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">小規模な建物は準耐火でも可の場合</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#b06a52" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#e0b3a4"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#a03d21">準防火地域</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">規模に応じて耐火・準耐火が必要</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">木造でも延焼対策が求められる</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#b06a52" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#a03d21"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">売却への影響</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">建て替え費用が上がり査定に影響</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">重要事項説明で制限を伝える</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">指定の有無は都市計画図で確認できます。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：建築基準法61条・国土交通省の防火地域の案内</text>
+</g></svg>
