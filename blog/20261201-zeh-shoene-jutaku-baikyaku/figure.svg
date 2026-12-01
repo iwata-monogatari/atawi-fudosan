@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">ZEHを構成する3要素</title>
+<desc id="d">断熱、省エネ、創エネの組み合わせで収支ゼロを目指す。</desc>
+<rect width="400" height="596" rx="18" fill="#fdf3e3"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#a05a1e">ZEHを構成する3要素</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#d9b183"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#a05a1e">断熱を高める</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">壁・窓の断熱で冷暖房の負荷を減らす</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">UA値などの性能値で示される</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#b07f4e" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#d9b183"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#a05a1e">省エネ設備を使う</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">高効率の給湯器やエアコン</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">LED照明などで消費を抑える</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#b07f4e" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#a05a1e"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">創エネを組み合わせる</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">太陽光発電でエネルギーを創る</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">蓄電池と組み合わせる例もある</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">性能は評価書や認定書で裏づけることが大切です。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：経済産業省・国土交通省のZEHの案内</text>
+</g></svg>

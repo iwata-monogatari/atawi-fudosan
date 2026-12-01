@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">ハザードマップ確認の手順</title>
+<desc id="d">所在地、浸水深、避難先の順に確認する。</desc>
+<rect width="400" height="596" rx="18" fill="#eaf3ee"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1e6a4a">ハザードマップ確認の手順</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#93bda6"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1e6a4a">所在地を確認</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">洪水・内水・高潮の各マップを見る</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">想定の種類と公表年を控える</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#4e8870" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#93bda6"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1e6a4a">浸水の深さを読む</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">色分けで想定される深さを確認</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">家屋倒壊等氾濫想定区域も確認</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#4e8870" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1e6a4a"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">避難につなげる</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">最寄りの避難場所と経路を確認</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">過去の浸水実績もあわせて伝える</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">想定は最大規模の降雨などを前提に作られます。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：水防法・国土交通省ハザードマップの案内</text>
+</g></svg>
