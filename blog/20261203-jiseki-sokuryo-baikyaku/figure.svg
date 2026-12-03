@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">公簿売買と実測売買</title>
+<desc id="d">登記面積で取引するか、実測して精算するかで進め方が変わる。</desc>
+<rect width="400" height="596" rx="18" fill="#f6f1e7"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#7a5a1e">公簿売買と実測売買</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#d2bd8f"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#7a5a1e">公簿売買</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">登記面積のまま総額で取引</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">実測との差で精算しない約束</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#97814e" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#d2bd8f"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#7a5a1e">実測売買</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">実測面積×単価で精算する</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">差額の清算条件を契約に明記</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#97814e" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#7a5a1e"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">地積更正登記</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">実測に合わせて登記を直す</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">境界確定が前提・調査士へ依頼</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">契約前に面積の扱いを決めることが大切です。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：法務省の登記案内・不動産登記法</text>
+</g></svg>
