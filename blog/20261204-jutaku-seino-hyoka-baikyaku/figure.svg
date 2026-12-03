@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">住宅性能評価のしくみ</title>
+<desc id="d">設計評価と建設評価、10分野の等級表示をまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#eaf5ee"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#256b3a">住宅性能評価のしくみ</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a9cdb2"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#256b3a">設計住宅性能評価</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">設計図書をもとに性能を評価</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">着工前に取得する</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#256b3a" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#a9cdb2"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#256b3a">建設住宅性能評価</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">施工段階と完成時を現場で確認</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">設計どおり作られたかを確認</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#256b3a" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#256b3a"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">等級表示</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">耐震・省エネなど10分野を表示</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">数字が大きいほど性能が高い項目が多い</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">第三者機関の評価が買主への説明資料になります。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：国土交通省「住宅性能表示制度」の案内</text>
+</g></svg>
