@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">相続登記の義務化の要点</title>
+<desc id="d">義務化の時期、期限、過料、猶予をまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#eef4f8"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1e5a7a">相続登記の義務化の要点</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#9dbfd2"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1e5a7a">義務の開始</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">2024年4月1日から義務化</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">相続で取得した不動産が対象</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#4e7288" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#9dbfd2"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1e5a7a">申請の期限</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">取得を知った日から3年以内</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">怠ると10万円以下の過料の対象</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#4e7288" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1e5a7a"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">過去の相続</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">施行前の相続も対象</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">2027年3月31日まで猶予期間</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">名義を整えることが売却の第一歩です。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：法務省「相続登記の義務化」の案内</text>
+</g></svg>
