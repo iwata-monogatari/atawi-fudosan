@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">区画整理の3つの言葉</title>
+<desc id="d">仮換地・清算金・保留地の意味をまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#eef4f8"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1e5a7a">区画整理の3つの言葉</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#9dbfd2"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1e5a7a">仮換地</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">換地処分までの仮の割り当て地</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">使用収益の開始日が取引の鍵</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#4e7288" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#9dbfd2"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1e5a7a">清算金</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">換地の不均衡を事業終了時に精算</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">徴収・交付の見込みを契約で明示</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#4e7288" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1e5a7a"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">保留地</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">事業費に充てるため施行者が確保</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">一般の売却地とは出所が異なる</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">言葉の意味の共有がトラブル防止の第一歩です。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：土地区画整理法・国土交通省の案内</text>
+</g></svg>
