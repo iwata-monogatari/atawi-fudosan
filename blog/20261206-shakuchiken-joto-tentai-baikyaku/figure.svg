@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">借地権譲渡の進み方</title>
+<desc id="d">承諾協議から裁判所の許可までの流れをまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#f4f0e8"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#7a5a1e">借地権譲渡の進み方</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#d2bd8f"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#7a5a1e">地主への相談</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">譲渡の理由と買主の情報を伝える</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">譲渡承諾料の協議を始める</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#8a734a" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#d2bd8f"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#7a5a1e">承諾が得られない場合</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">借地借家法19条の許可を裁判所へ申立て</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">財産上の給付（承諾料相当）を命じられることも</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#8a734a" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#7a5a1e"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">譲渡の実行</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">許可または承諾を得てから決済する</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">地代や名義の変更手続きを完了させる</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">無断譲渡は解除原因。順序を守ることが大切です。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：借地借家法19条・20条（e-Gov法令検索）をもとに作成</text>
+</g></svg>
