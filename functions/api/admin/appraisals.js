@@ -8,8 +8,8 @@ export async function onRequest({request,env}) {
       const url=new URL(request.url), {page,limit,offset}=paging(url,100);
       const q=(url.searchParams.get('q')||'').slice(0,100);
       const escaped=q.replace(/[\\%_]/g,'\\$&');
-      const where=q?"WHERE (address LIKE ? ESCAPE '\\' OR customer_name LIKE ? ESCAPE '\\' OR phone LIKE ? ESCAPE '\\' OR email LIKE ? ESCAPE '\\')":'';
-      const values=q?Array(4).fill('%'+escaped+'%'):[];
+      const where=q?"WHERE (address LIKE ? ESCAPE '\\' OR town LIKE ? ESCAPE '\\' OR customer_name LIKE ? ESCAPE '\\' OR phone LIKE ? ESCAPE '\\' OR email LIKE ? ESCAPE '\\')":'';
+      const values=q?Array(5).fill('%'+escaped+'%'):[];
       const [rows,count]=await env.APPRAISAL_DB.batch([
         env.APPRAISAL_DB.prepare(`SELECT * FROM appraisal_requests ${where} ORDER BY received_date DESC,created_at DESC,id DESC LIMIT ? OFFSET ?`).bind(...values,limit,offset),
         env.APPRAISAL_DB.prepare(`SELECT COUNT(*) AS total FROM appraisal_requests ${where}`).bind(...values),
@@ -29,7 +29,9 @@ export async function onRequest({request,env}) {
       return reply({ok:true,item:saved},result.meta.changes?201:200);
     }
     if (!Number.isInteger(input.version) || input.version<1) return reply({error:'再読込みしてから編集してください。'},400);
-    const result=await env.APPRAISAL_DB.prepare(`UPDATE appraisal_requests SET ${FIELDS.map(k=>k+' = ?').join(',')},updated_at = ?,version = version + 1 WHERE id = ? AND version = ?`).bind(...FIELDS.map(k=>row[k]),now,input.id,input.version).run();
+    // Older open forms do not send town: preserve an already entered public town.
+    const fields=FIELDS.filter(k=>k!=='town'||Object.hasOwn(input,'town'));
+    const result=await env.APPRAISAL_DB.prepare(`UPDATE appraisal_requests SET ${fields.map(k=>k+' = ?').join(',')},updated_at = ?,version = version + 1 WHERE id = ? AND version = ?`).bind(...fields.map(k=>row[k]),now,input.id,input.version).run();
     if (!result.meta.changes) return reply({error:'別の画面で更新されました。一覧を再読込みしてから編集してください。'},409);
     return reply({ok:true,item:await env.APPRAISAL_DB.prepare('SELECT * FROM appraisal_requests WHERE id = ?').bind(input.id).first()});
   } catch { return reply({error:'DBの処理に失敗しました。入力を残したまま、時間をおいて再度保存してください。'},503); }

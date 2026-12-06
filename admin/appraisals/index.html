@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>査定依頼の登録・管理｜富士ヶ丘サービス</title><link rel="stylesheet" href="/assets/appraisals.css?v=20261207-2"><script src="/assets/appraisals-admin.js?v=20261207" defer></script></head>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>査定依頼の登録・管理｜富士ヶ丘サービス</title><link rel="stylesheet" href="/assets/appraisals.css?v=20261207-2"><script src="/assets/appraisals-admin.js?v=20261207-town" defer></script></head>
 <body class="appraisal-page"><header class="appraisal-header"><a class="appraisal-brand" href="/">富士ヶ丘サービス · 査定依頼管理</a><a href="/appraisals/">公開一覧を見る</a></header>
 <main class="appraisal-main"><h1>査定依頼の登録・管理</h1><p>査定依頼日が新しい順に表示します。登録内容はDBに保存されます。</p>
 <section class="appraisal-card appraisal-login" id="loginPanel"><h2>管理者ログイン</h2><form id="loginForm"><label>管理用パスワード<input type="password" name="password" autocomplete="current-password" required maxlength="200"></label><div class="appraisal-actions"><button type="submit">ログイン</button></div></form><p role="status" class="appraisal-message" id="loginMessage">ログイン状態を確認しています…</p></section>
@@ -7,6 +7,7 @@
 <section class="appraisal-card" id="editor" hidden><h2 id="editorTitle">査定依頼を登録する</h2><form id="recordForm"><div class="appraisal-fields">
 <label>査定依頼日（必須）<input name="received_date" type="date" required></label>
 <label>物件の市町名（必須）<select name="municipality" required><option value="">選択してください</option><option>磐田市</option><option>袋井市</option><option>森町</option><option>掛川市</option><option>菊川市</option><option>御前崎市</option><option>湖西市</option><option>浜松市</option></select></label>
+<label class="wide">大字・町名（公開用）<input name="town" maxlength="100" autocomplete="off" placeholder="例：大字・町名のみ"><span class="help">公開一覧では「袋井市 ○○」のように市町名に続けて表示します。番地・地番、建物名、部屋番号は入れず、下の物件所在地に入力してください。未入力の場合は市町名のみ表示します。</span></label>
 <label>物件種別（必須）<select name="property_type" required><option value="">選択してください</option><option>戸建て</option><option>土地</option><option>マンション</option><option>一棟建物</option><option>農地</option><option>その他</option></select></label>
 <label>対応状況<select name="status"><option>受付</option><option>調査中</option><option>査定済み</option><option>対応完了</option><option>保留</option></select></label>
 <label class="wide">物件所在地（市町名・町名・番地／地番まで必須）<input name="address" required maxlength="300" autocomplete="off"><span class="help">番地・地番は固定資産税の課税明細書や登記書類で確認してください。枝番まで入力します。</span></label>
@@ -14,6 +15,6 @@
 <label>電話番号<input name="phone" type="tel" maxlength="40" autocomplete="off"><span class="help">電話番号かメールアドレスのどちらかが必要です。</span></label>
 <label>メールアドレス<input name="email" type="email" maxlength="254" autocomplete="off"></label>
 <label class="wide">相談内容・対応メモ<textarea name="notes" rows="5" maxlength="3000"></textarea></label>
-<label class="wide publish-choice"><input name="published" type="checkbox"><span>公開一覧に掲載する<span class="help">査定依頼日・市町名・物件種別だけが一般公開されます。依頼者への掲載確認が済んだ依頼で選択してください。チェックを外して保存すると非公開になります。</span></span></label>
+<label class="wide publish-choice"><input name="published" type="checkbox"><span>公開一覧に掲載する<span class="help">査定依頼日・市町名・大字／町名だけが一般公開されます。物件種別や番地・地番は公開されません。依頼者への掲載確認が済んだ依頼で選択してください。チェックを外して保存すると非公開になります。</span></span></label>
 </div><div class="appraisal-actions"><button type="submit" id="saveRecord">保存する</button><button type="button" class="secondary" id="cancelEdit">閉じる</button></div><p role="status" id="saveMessage" class="appraisal-message"></p></form></section>
 <section class="appraisal-card"><h2>登録済みの査定依頼</h2><form id="searchForm" class="appraisal-toolbar"><label>氏名・所在地・連絡先で検索<input name="q" type="search" maxlength="100"></label><button type="submit">検索</button><button type="button" class="secondary" id="reloadRecords">再読み込み</button></form><p role="status" id="listMessage" class="appraisal-message"></p><div id="records"></div><div class="appraisal-pagination"><button type="button" id="previous" disabled>前のページ</button><span id="pageLabel"></span><button type="button" id="next" disabled>次のページ</button></div></section></div><noscript><p>管理画面の利用にはJavaScriptを有効にしてください。</p></noscript></main></body></html>

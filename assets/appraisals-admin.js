@@ -23,7 +23,7 @@
       if(request!==sequence)return;$('records').replaceChildren();
       for(const item of data.items){
         const article=node('article','');article.className='appraisal-admin-record';
-        article.append(node('h3',`${item.received_date.replaceAll('-','/')} · ${item.municipality} · ${item.property_type}`));
+        article.append(node('h3',`${item.received_date.replaceAll('-','/')} · ${[item.municipality,item.town].filter(Boolean).join(' ')} · ${item.property_type}`));
         const label=node('p','');for(const value of [item.status,item.published?'公開中':'非公開']){const badge=node('span',value);badge.className='badge';label.append(badge);}article.append(label);
         const dl=node('dl','');for(const [key,title] of [['address','所在地'],['customer_name','依頼者名'],['phone','電話'],['email','メール'],['notes','メモ']]){dl.append(node('dt',title),node('dd',item[key]||'未入力'));}article.append(dl);
         const button=node('button','編集する');button.type='button';button.className='secondary';button.addEventListener('click',()=>edit(item));article.append(button);$('records').append(article);

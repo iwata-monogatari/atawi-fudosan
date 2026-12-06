@@ -17,7 +17,7 @@
       if(current!==sequence) return;
       for(const item of data.items) {
         const row=document.createElement('tr');
-        for(const value of [item.received_date.replaceAll('-','/'),item.municipality,item.property_type]) {
+        for(const value of [item.received_date.replaceAll('-','/'),[item.municipality,item.town].filter(Boolean).join(' ')]) {
           const cell=document.createElement('td');cell.textContent=value;row.append(cell);
         }
         body.append(row);

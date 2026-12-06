@@ -3,7 +3,7 @@ import { addressValid } from '../../assets/property-address-core.mjs';
 export const CITIES = ['磐田市','袋井市','森町','掛川市','菊川市','御前崎市','湖西市','浜松市'];
 export const TYPES = ['戸建て','土地','マンション','一棟建物','農地','その他'];
 export const STATUSES = ['受付','調査中','査定済み','対応完了','保留'];
-export const FIELDS = ['received_date','municipality','property_type','address','customer_name','phone','email','notes','status','published'];
+export const FIELDS = ['received_date','municipality','town','property_type','address','customer_name','phone','email','notes','status','published'];
 export const COOKIE = '__Host-appraisal_session';
 const encoder = new TextEncoder();
 
@@ -45,7 +45,7 @@ export async function authorized(request, env, now=Date.now()) {
 export function sessionCookie(value, age=28800) { return `${COOKIE}=${value}; Path=/; Secure; HttpOnly; SameSite=Strict; Max-Age=${age}`; }
 export function validateRecord(input) {
   const row={};
-  const limits={received_date:10,municipality:10,property_type:10,address:300,customer_name:100,phone:40,email:254,notes:3000,status:10};
+  const limits={received_date:10,municipality:10,town:100,property_type:10,address:300,customer_name:100,phone:40,email:254,notes:3000,status:10};
   for(const [key,max] of Object.entries(limits)) {
     if (input[key]!=null && typeof input[key]!=='string') throw new Error('入力形式を確認してください。');
     row[key]=(input[key]||'').trim();

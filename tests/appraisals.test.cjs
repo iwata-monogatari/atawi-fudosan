@@ -8,6 +8,7 @@ if(!globalThis.crypto)globalThis.crypto=webcrypto;
 const base='https://fudosan.atawi.link';
 function database(){
   const db=new DatabaseSync(':memory:');db.exec(fs.readFileSync(path.join(__dirname,'../migrations/0001_appraisals.sql'),'utf8'));
+  db.exec(fs.readFileSync(path.join(__dirname,'../migrations/0002_appraisal_town.sql'),'utf8'));
   const wrap=(sql,args=[])=>({bind:(...args)=>wrap(sql,args),run:async()=>({meta:{changes:Number(db.prepare(sql).run(...args).changes)}}),first:async()=>db.prepare(sql).get(...args)||null,all:async()=>({results:db.prepare(sql).all(...args)})});
   return {prepare:sql=>wrap(sql),batch:async statements=>Promise.all(statements.map(s=>s.all())),close:()=>db.close()};
 }
@@ -21,6 +22,33 @@ async function setup(){
 }
 const record=(date='2026-12-07',extra={})=>({id:crypto.randomUUID(),received_date:date,municipality:'磐田市',property_type:'戸建て',address:'磐田市見付123番地4',customer_name:'LOCAL TEST PRIVATE',phone:'0538-00-0000',email:'',notes:'PRIVATE NOTES',status:'受付',published:true,...extra});
 
+test('town migration preserves existing records and does not infer a public town from a private address',()=>{
+  const db=new DatabaseSync(':memory:');try{
+    db.exec(fs.readFileSync(path.join(__dirname,'../migrations/0001_appraisals.sql'),'utf8'));
+    db.exec("INSERT INTO appraisal_requests(id,received_date,municipality,property_type,address,created_at,updated_at) VALUES ('existing','2026-12-07','袋井市','土地','袋井市高尾123番地4','before','before')");
+    db.exec(fs.readFileSync(path.join(__dirname,'../migrations/0002_appraisal_town.sql'),'utf8'));
+    const item=db.prepare('SELECT * FROM appraisal_requests').get();
+    assert.equal(item.town,'');assert.equal(item.address,'袋井市高尾123番地4');assert.equal(item.property_type,'土地');assert.equal(item.version,1);
+  }finally{db.close();}
+});
+
+test('town persists, is editable and public; property type and full address remain private; older forms preserve town',async()=>{
+  const {env,admin,request}=await setup();try{
+    const input=record('2026-12-07',{municipality:'袋井市',town:'高尾',address:'袋井市高尾123番地4',property_type:'土地'});
+    assert.equal((await admin.onRequest({env,request:request('POST',input)})).status,201);
+    const api=await import('../functions/api/appraisals.js');
+    const publicItems=async()=>(await (await api.onRequestGet({env,request:new Request(base+'/api/appraisals')})).json()).items;
+    assert.deepEqual((await publicItems())[0],{received_date:'2026-12-07',municipality:'袋井市',town:'高尾'});
+    const saved=await (await admin.onRequest({env,request:request('GET')})).json();
+    assert.equal(saved.items[0].town,'高尾');assert.equal(saved.items[0].property_type,'土地');assert.equal(saved.items[0].address,'袋井市高尾123番地4');
+    const oldForm={...input,version:1};delete oldForm.town;
+    assert.equal((await admin.onRequest({env,request:request('PUT',oldForm)})).status,200);assert.equal((await publicItems())[0].town,'高尾');
+    assert.equal((await admin.onRequest({env,request:request('PUT',{...input,version:2,town:'高尾町',address:'袋井市高尾町123番地4'})})).status,200);
+    assert.equal((await publicItems())[0].town,'高尾町');
+    assert.equal((await admin.onRequest({env,request:request('PUT',{...input,version:3,town:''})})).status,200);assert.equal((await publicItems())[0].town,'');
+  }finally{env.APPRAISAL_DB.close();}
+});
+
 test('public list selects only approved fields, newest request date first; newest 5, pagination and city filters',async()=>{
   const {env,admin,request}=await setup();
   try{
@@ -29,7 +57,7 @@ test('public list selects only approved fields, newest request date first; newes
     const api=await import('../functions/api/appraisals.js');
     const get=query=>api.onRequestGet({env,request:new Request(base+'/api/appraisals?'+query)});
     const data=await (await get('limit=5')).json();assert.equal(data.total,7);assert.deepEqual(data.items.map(r=>r.received_date),['2026-12-07','2026-12-06','2026-12-05','2026-12-04','2026-12-03']);
-    assert.deepEqual(Object.keys(data.items[0]).sort(),['municipality','property_type','received_date']);
+    assert.deepEqual(Object.keys(data.items[0]).sort(),['municipality','received_date','town']);
     assert.ok(!JSON.stringify(data).includes('PRIVATE'));
     assert.equal((await (await get('limit=5&page=2')).json()).items.length,2);
     assert.equal((await (await get('city=袋井市')).json()).total,0);
@@ -52,7 +80,7 @@ test('private API rejects missing/tampered/expired cookies and foreign origins; 
   const {env,admin,request,core}=await setup();try{
     for(const cookie of ['',core.COOKIE+'=forged',core.COOKIE+'='+await core.sessionValue(env,Date.now()-9*3600000)])assert.equal((await admin.onRequest({env,request:request('GET',null,{Cookie:cookie})})).status,401);
     assert.equal((await admin.onRequest({env,request:request('POST',record(),{Origin:'https://evil.test'})})).status,403);
-    for(const patch of [{address:'磐田市見付'},{municipality:'森町'},{phone:'',email:''},{received_date:'2026-02-30'},{published:'true'},{property_type:'<script>'}])assert.equal((await admin.onRequest({env,request:request('POST',record(undefined,patch))})).status,400);
+    for(const patch of [{address:'磐田市見付'},{municipality:'森町'},{phone:'',email:''},{received_date:'2026-02-30'},{published:'true'},{property_type:'<script>'},{town:123},{town:'町'.repeat(101)}])assert.equal((await admin.onRequest({env,request:request('POST',record(undefined,patch))})).status,400);
     assert.equal((await admin.onRequest({env,request:request('DELETE')})).status,405);
     assert.equal((await (await admin.onRequest({env,request:request('GET')})).json()).total,0);
   }finally{env.APPRAISAL_DB.close();}
