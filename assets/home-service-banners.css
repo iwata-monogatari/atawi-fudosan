@@ -1,0 +1,17 @@
+/* Let the two consultation banners fill the left column as the request list grows. */
+.home-refresh .hero .hero-copy{display:flex;flex-direction:column;align-self:stretch}
+.hero-service-links{display:grid;grid-template-rows:repeat(2,minmax(116px,1fr));gap:12px;margin-top:22px;flex:1}
+.hero-service-banner{display:grid;grid-template-columns:48px minmax(0,1fr) 30px;gap:14px;align-items:center;padding:18px;border:1px solid;border-radius:16px;text-decoration:none;box-shadow:0 5px 16px #153f5110}
+.hero-service-banner--sale{background:#164d68;border-color:#164d68;color:#fff}
+.hero-service-banner--loan{background:#fff3df;border-color:#d9b975;color:#634618}
+.hero-service-banner--sale:hover{background:#103d54}
+.hero-service-banner--loan:hover{background:#ffebca}
+.hero-service-icon{display:grid;place-items:center;width:48px;height:48px;border:1px solid currentColor;border-radius:12px;font-size:14px;font-weight:700}
+.hero-service-copy{min-width:0}
+.hero-service-copy>span,.hero-service-copy>strong{display:block}
+.hero-service-label{font-size:12px;line-height:1.7}
+.hero-service-copy>strong{font-size:24px;line-height:1.5;margin:2px 0 4px;letter-spacing:.02em}
+.hero-service-description{font-size:13px;line-height:1.7}
+.hero-service-arrow{display:grid;place-items:center;width:30px;height:30px;border:1px solid currentColor;border-radius:50%;font-size:20px;line-height:1}
+@media(max-width:1000px){.hero-service-banner{grid-template-columns:minmax(0,1fr) 30px;padding:16px;gap:10px}.hero-service-icon{display:none}.hero-service-copy>strong{font-size:22px}}
+@media(max-width:700px){.hero-service-links{flex:none;margin-top:18px;grid-template-rows:repeat(2,minmax(112px,auto))}.hero-service-banner{border-radius:12px}.hero-service-copy>strong{font-size:21px}}
