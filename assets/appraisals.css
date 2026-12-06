@@ -10,7 +10,7 @@
 .appraisal-table th:first-child{width:42%}
 .appraisal-preview .appraisal-table{font-size:14px}
 .appraisal-preview .appraisal-table th,.appraisal-preview .appraisal-table td{padding:10px 4px}
-.appraisal-preview .appraisal-more{display:inline-block;font-size:14px;font-weight:700;margin-top:16px;color:#12678e}
+.appraisal-preview .appraisal-heading-more{display:inline-block;font-size:14px;font-weight:700;color:#12678e}
 .appraisal-message{font-size:14px;line-height:1.8;color:#526d7b;margin:12px 0}
 .appraisal-message[data-error="true"]{color:#a32323}
 .appraisal-page{margin:0;background:#f3f8fb;color:#163c50;font:16px/1.8 system-ui,-apple-system,"Noto Sans JP",sans-serif}
