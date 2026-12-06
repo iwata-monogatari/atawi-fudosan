@@ -1,0 +1,61 @@
+/* Compact homepage hero; preserve the five-row list and shared column baseline. */
+.home-compact .hero{padding:30px 0 34px}
+.home-compact .hero .hero-grid{gap:28px}
+.home-compact .hero .hero-product-name{margin-bottom:6px;padding:4px 12px}
+.home-compact .hero .area{margin-bottom:10px}
+.home-compact .hero h1{font-size:36px;line-height:1.4;margin:0 0 14px;letter-spacing:.015em}
+.home-compact .hero .lead{margin-bottom:10px;font-size:16px;line-height:1.75}
+.home-compact .home-hero-assignee{margin:10px 0 14px}
+.home-compact .home-hero-assignee .home-hero-person{width:64px;height:64px}
+.home-compact .home-hero-assignee span,.home-compact .home-hero-assignee .home-person-link{font-size:13px}
+.home-compact .home-hero-actions{grid-template-columns:1.2fr 1fr;gap:10px;max-width:none}
+.home-compact .home-hero-actions .btn{font-size:14px;padding:12px 8px;min-height:48px}
+.home-compact .customer-phone-entry{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 12px;margin:8px 0 2px}
+.home-compact .customer-phone-entry>a{font-size:15px}
+.home-compact .customer-phone-entry>small{font-size:12px}
+.home-compact .hero-help{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 12px}
+.home-compact .hero .hero-reassurance{margin:0;font-size:13px;line-height:1.65}
+.home-compact .hero-terms-link{font-size:13px;padding:10px 0}
+.home-compact .hero-service-links{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(130px,1fr);gap:12px;margin-top:16px}
+.home-compact .hero-service-banner{position:relative;display:flex;align-items:center;padding:16px 16px 38px;border-radius:14px}
+.home-compact .hero-service-icon{display:none}
+.home-compact .hero-service-copy>strong{font-size:21px;letter-spacing:0;line-height:1.5;margin:5px 0}
+.home-compact .hero-service-label{font-size:12px}
+.home-compact .hero-service-description{font-size:13px}
+.home-compact .hero-service-arrow{position:absolute;right:14px;bottom:12px;width:24px;height:24px;font-size:18px}
+.home-compact .home-hero-sidebar{gap:16px}
+.home-compact .home-hero-room{aspect-ratio:2.25/1;object-position:center 56%}
+.home-compact .home-hero-photo{border-radius:16px}
+.home-compact .home-hero-photo figcaption{padding:10px 16px}
+.home-compact .home-hero-photo figcaption span{font-size:14px}
+.home-compact .home-hero-photo figcaption small{font-size:12px}
+.home-compact .appraisal-preview{padding:16px;border-radius:16px}
+.home-compact .appraisal-preview h2 a.appraisal-banner{padding:12px 14px;border-radius:10px}
+.home-compact .appraisal-banner-title{font-size:20px;letter-spacing:0}
+.home-compact .appraisal-preview .appraisal-caption{font-size:13px;margin:10px 0}
+.home-compact .appraisal-preview .appraisal-table th,.home-compact .appraisal-preview .appraisal-table td{padding:10px}
+@media(min-width:701px) and (max-width:1000px){
+ .home-compact .hero h1{font-size:30px}
+ .home-compact .home-hero-actions{grid-template-columns:1fr}
+ .home-compact .hero-service-banner{padding:14px 12px 38px}
+ .home-compact .hero-service-copy>strong{font-size:18px}
+}
+@media(max-width:700px){
+ .home-compact .hero{padding:22px 0 26px}
+ .home-compact .hero .hero-grid{gap:20px}
+ .home-compact .home-hero-actions{grid-template-columns:1fr;gap:8px}
+ .home-compact .home-hero-actions .btn{padding:10px 12px;min-height:44px;font-size:15px}
+ .home-compact .hero-service-links{grid-template-rows:auto;margin-top:12px;gap:10px}
+ .home-compact .hero-service-banner{padding:12px 12px 36px}
+ .home-compact .hero-service-copy>strong{font-size:17px}
+ .home-compact .hero-service-description{font-size:12px}
+ .home-compact .home-hero-room{aspect-ratio:2.3/1}
+ .home-compact .appraisal-preview{padding:14px}
+ .home-compact .appraisal-banner-title{font-size:19px}
+ .home-compact .appraisal-preview .appraisal-table th,.home-compact .appraisal-preview .appraisal-table td{padding:10px 6px}
+}
+@media(max-width:360px){
+ .home-compact .hero-service-links{grid-template-columns:1fr}
+ .home-compact .hero-service-banner{padding:12px 44px 12px 14px}
+ .home-compact .hero-service-arrow{top:50%;bottom:auto;transform:translateY(-50%)}
+}
