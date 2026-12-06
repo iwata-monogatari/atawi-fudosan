@@ -27,7 +27,7 @@
 .appraisal-page label{display:block;font-weight:650;font-size:14px}
 .appraisal-page input,.appraisal-page select,.appraisal-page textarea{width:100%;min-width:0;max-width:100%;padding:11px 12px;border:1px solid #9bb7c5;border-radius:7px;background:#fff;color:#163c50;font:inherit;margin-top:5px}
 .appraisal-page input[type=checkbox]{width:20px;height:20px;margin:0;flex:none}
-.appraisal-page button,.appraisal-button{border:1px solid #12678e;border-radius:7px;background:#12678e;color:#fff;padding:10px 20px;font:650 16px/1.5 system-ui;cursor:pointer;text-decoration:none;display:inline-block}
+.appraisal-page button,.appraisal-page a.appraisal-button{border:1px solid #12678e;border-radius:7px;background:#12678e;color:#fff;padding:10px 20px;font:650 16px/1.5 system-ui;cursor:pointer;text-decoration:none;display:inline-block}
 .appraisal-page button.secondary{background:#fff;color:#12678e}
 .appraisal-page button:disabled{opacity:.5;cursor:default}
 .appraisal-page :focus-visible,.appraisal-preview :focus-visible{outline:3px solid #e8ab14;outline-offset:3px}
