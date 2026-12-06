@@ -36,6 +36,18 @@ export function headerStylesheetHref(href) {
 export async function onRequest(context) {
   const url = new URL(context.request.url);
 
+  // The administration shell uses no analytics or injected public footer.
+  // All private records are returned only by the authenticated admin API.
+  if (url.pathname.startsWith('/admin/') || url.pathname.startsWith('/api/admin/')) {
+    const result = await context.next();
+    const response = new Response(result.body, result);
+    response.headers.set('Cache-Control', 'no-store');
+    response.headers.set('X-Robots-Tag', 'noindex, nofollow');
+    response.headers.set('Referrer-Policy', 'no-referrer');
+    response.headers.set('Content-Security-Policy', "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'");
+    return response;
+  }
+
   // 旧見本PDFには価格目安がなく実費請求の記載も残るため、新しい詳細見本へ案内する。
   if (
     url.pathname === "/karte/sample/pdf/fujigaoka-jikka-karte-sample-a.pdf" ||
