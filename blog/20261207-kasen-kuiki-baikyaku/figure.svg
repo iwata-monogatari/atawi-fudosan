@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="443" viewBox="0 0 400 443" role="img" aria-labelledby="t d">
+<title id="t">河川区域と河川保全区域</title>
+<desc id="d">区域ごとの制限の考え方をまとめる。</desc>
+<rect width="400" height="443" rx="18" fill="#eaf5fb"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#0f6391">河川区域と河川保全区域</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a3cbe0"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#0f6391">河川区域</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">河川の流水が存する土地や堤防など</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">占用・工作物の設置には河川法の許可</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#5b87a0" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#0f6391"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#fff">河川保全区域</text>
+<text x="36" y="301" font-size="20" font-weight="bold" fill="#fff">河川区域に隣接する指定された土地</text>
+<text x="36" y="329" font-size="20" font-weight="bold" fill="#fff">建築や掘削などに許可が必要な場合がある</text>
+<text x="24" y="397" font-size="20" fill="#1e3f55">区域の範囲は河川管理者への照会で確認します。</text>
+<text x="24" y="425" font-size="20" fill="#4e7288">出典：河川法26条・27条・55条（e-Gov法令検索）をもとに作成</text>
+</g></svg>
