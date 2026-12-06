@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="749" viewBox="0 0 400 749" role="img" aria-labelledby="t d">
+<title id="t">8種制限の主な内容</title>
+<desc id="d">買主保護の代表的な項目をまとめる。</desc>
+<rect width="400" height="749" rx="18" fill="#eef4f8"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1e5a7a">8種制限の主な内容</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#9dbfd2"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1e5a7a">クーリングオフ</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">事務所等以外で申込み・契約した場合</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">書面で告知を受けた日から8日間は解除可能</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#4e7288" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#9dbfd2"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1e5a7a">手付の制限</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">手付金は代金の2割まで</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">業者は手付を貸付け等で相殺できない</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#4e7288" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#fff" stroke="#9dbfd2"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#1e5a7a">損害賠償額の予定の制限</text>
+<text x="36" y="454" font-size="20" fill="#1e3f55">違約金等の合計は代金の2割が上限</text>
+<text x="36" y="482" font-size="20" fill="#1e3f55">超える特約は超える部分が無効</text>
+<path d="M200 517v12m-5-5 5 5 5-5" fill="none" stroke="#4e7288" stroke-width="2"/>
+<rect x="20" y="531" width="360" height="136" rx="12" fill="#1e5a7a"/>
+<text x="36" y="567" font-size="24" font-weight="bold" fill="#fff">契約不適合責任の特約制限</text>
+<text x="36" y="607" font-size="20" font-weight="bold" fill="#fff">買主に不利な特約は無効</text>
+<text x="36" y="635" font-size="20" font-weight="bold" fill="#fff">通知期間を引渡しから2年未満にする特約も無効</text>
+<text x="24" y="703" font-size="20" fill="#1e3f55">売主が業者の場合だけに課される特別ルールです。</text>
+<text x="24" y="731" font-size="20" fill="#4e7288">出典：宅地建物取引業法35条・37条の2・38条〜41条（e-Gov法令検索）をもとに作成</text>
+</g></svg>
