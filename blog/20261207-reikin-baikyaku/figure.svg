@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="443" viewBox="0 0 400 443" role="img" aria-labelledby="t d">
+<title id="t">礼金と敷金の違い</title>
+<desc id="d">返還の有無と役割の違いをまとめる。</desc>
+<rect width="400" height="443" rx="18" fill="#fdf3e7"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#a85b12">礼金と敷金の違い</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#e3c493"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#a85b12">礼金</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">契約成立への謝礼としての一時金</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">契約終了時も返還されない</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#a87f4a" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#a85b12"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#fff">敷金</text>
+<text x="36" y="301" font-size="20" font-weight="bold" fill="#fff">家賃滞納や原状回復に備える預かり金</text>
+<text x="36" y="329" font-size="20" font-weight="bold" fill="#fff">退去時に費用を差し引いて返還する</text>
+<text x="24" y="397" font-size="20" fill="#1e3f55">契約書に金額と扱いを明記することが大切です。</text>
+<text x="24" y="425" font-size="20" fill="#4e7288">出典：民法622条の2（敷金）・国土交通省「原状回復をめぐるトラブルとガイドライン」をもとに作成</text>
+</g></svg>
