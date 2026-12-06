@@ -13,5 +13,10 @@
 .hero-service-copy>strong{font-size:24px;line-height:1.5;margin:2px 0 4px;letter-spacing:.02em}
 .hero-service-description{font-size:13px;line-height:1.7}
 .hero-service-arrow{display:grid;place-items:center;width:30px;height:30px;border:1px solid currentColor;border-radius:50%;font-size:20px;line-height:1}
+@media(min-width:701px){
+ .home-hero-sidebar{align-self:stretch;grid-template-rows:auto 1fr}
+ .home-refresh .appraisal-preview{display:flex;flex-direction:column}
+ .home-refresh .appraisal-preview .appraisal-message{margin-top:auto;padding-top:12px}
+}
 @media(max-width:1000px){.hero-service-banner{grid-template-columns:minmax(0,1fr) 30px;padding:16px;gap:10px}.hero-service-icon{display:none}.hero-service-copy>strong{font-size:22px}}
 @media(max-width:700px){.hero-service-links{flex:none;margin-top:18px;grid-template-rows:repeat(2,minmax(112px,auto))}.hero-service-banner{border-radius:12px}.hero-service-copy>strong{font-size:21px}}
