@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="443" viewBox="0 0 400 443" role="img" aria-labelledby="t d">
+<title id="t">地役権の関係</title>
+<desc id="d">要役地と承役地の関係をまとめる。</desc>
+<rect width="400" height="443" rx="18" fill="#edf6f3"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#17705c">地役権の関係</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a5cfc2"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#17705c">要役地（便益を受ける土地）</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">道路に面していない土地など</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">地役権とともに売買される</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#5b8a7d" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#17705c"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#fff">承役地（便益を供する土地）</text>
+<text x="36" y="301" font-size="20" font-weight="bold" fill="#fff">通行などの利用を認める土地</text>
+<text x="36" y="329" font-size="20" font-weight="bold" fill="#fff">所有者も自分の土地を使い続けられる</text>
+<text x="24" y="397" font-size="20" fill="#1e3f55">地役権は登記がなければ第三者に対抗できません。</text>
+<text x="24" y="425" font-size="20" fill="#4e7288">出典：民法280条・281条（e-Gov法令検索）をもとに作成</text>
+</g></svg>

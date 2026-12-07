@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="443" viewBox="0 0 400 443" role="img" aria-labelledby="t d">
+<title id="t">任意売却と競売の違い</title>
+<desc id="d">売却価格・引越し・残債の扱いの違いをまとめる。</desc>
+<rect width="400" height="443" rx="18" fill="#eef4fb"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1f5fa8">任意売却と競売の違い</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1f5fa8">任意売却</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">市場価格の8〜9割で売れる可能性</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">引越しの時期を話し合える</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#1f5fa8"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#fff">競売</text>
+<text x="36" y="301" font-size="20" font-weight="bold" fill="#fff">市場価格の5〜7割程度になることが多い</text>
+<text x="36" y="329" font-size="20" font-weight="bold" fill="#fff">裁判所が入札で売り、代金納付後は退去を求められることがある</text>
+<text x="24" y="397" font-size="20" fill="#1e3f55">競売中でも、開札期日の前日までに決済できれば取り下げの可能性があります。</text>
+<text x="24" y="425" font-size="20" fill="#4e7288">出典：裁判所の競売手続きの案内と任意売却の解説をもとに作成</text>
+</g></svg>
