@@ -1141,23 +1141,23 @@ footer a:hover{color:#fff}
   .people-v2 figure{margin:0;border-radius:14px;overflow:hidden;background:#fff;border:1px solid #d3e5ee}
   .people-v2 figure img{display:block;width:100%;height:auto}
   .people-v2 figcaption{padding:10px 14px;font-size:13px;color:#526d7c}
-  .people-v2-body>*{margin:0}
-  .people-v2-body{display:grid;gap:12px;font-size:15px;line-height:1.75;color:#33505e}
-  .people-v2-name{font-size:14px;color:#527181}.people-v2-name b{font-size:20px;color:#185773;margin:0 6px}
-  .people-v2-office{background:#fff;border:1px solid #d3e5ee;border-radius:12px;padding:12px 16px}
-  .people-v2-office h3,.people-v2-sell h3{font-size:16px;margin:0 0 4px;color:#195c78}
-  .people-v2-office p,.people-v2-sell p{margin:0}
-  .people-v2-sell{border-top:1px solid #d2e5ed;padding-top:12px}
-  @media(max-width:760px){.people-v2{grid-template-columns:1fr;gap:16px}.people-v2-body{font-size:14px}}
+  .people-v2 figcaption b{color:#185773;font-size:17px;margin:0 4px}
+  .people-v2{align-items:stretch}.people-v2-body{display:grid;gap:12px;grid-auto-rows:1fr}
+  .pv2-bn{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border-radius:12px;background:#0f6b8c;color:#fff;text-decoration:none;line-height:1.4}
+  .pv2-bn:hover{background:#0b526c}
+  .pv2-bn strong{display:block;font-size:18px}.pv2-bn small{display:block;font-size:12px;opacity:.9;margin-top:3px}
+  .pv2-bn::after{content:"→";font-size:22px;font-weight:700}
+  .pv2-bn.light{background:#fff;color:#185773;border:1px solid #cfe2eb}.pv2-bn.light:hover{background:#f2f8fb}
+  .pv2-bn.tel{background:#e8ab14;color:#1d2b33}.pv2-bn.tel:hover{background:#d49a0c}
+  @media(max-width:760px){.people-v2{grid-template-columns:1fr;gap:16px}.pv2-bn strong{font-size:16px}}
   </style>
   <div class="people-v2">
-  <figure><img src="/assets/photos/office-staff.webp" alt="富士ヶ丘サービス不動産部門のスタッフ3名。中央が宅地建物取引士の大石浩之" width="880" height="660" loading="lazy" decoding="async"><figcaption>磐田市見付の事務所で、ご相談に対応します。</figcaption></figure>
+  <figure><img src="/assets/photos/office-staff.webp" alt="富士ヶ丘サービス不動産部門のスタッフ3名。中央が宅地建物取引士の大石浩之" width="880" height="660" loading="lazy" decoding="async"><figcaption>宅地建物取引士<b>大石 浩之</b>（静岡県知事 第027186号）ほか</figcaption></figure>
   <div class="people-v2-body">
-  <p class="people-v2-name">宅地建物取引士<b>大石 浩之</b>静岡県知事 第027186号</p>
-  <p>不動産と介護の事業を行う富士ヶ丘サービスが、ご家族のペースで考えるための材料を整理します。</p>
-  <div class="people-v2-office" id="place-title"><h3>富士ヶ丘サービス株式会社</h3><p>磐田市見付5789番地1／受付9〜18時（水曜・日曜は予約制）<br><a class="home-text-link" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'place'})">0538-31-3308</a></p></div>
-  <p>ご来店のほか、メール・電話でも相談できます。物件が対応地域なら、ご家族が遠方にお住まいでも依頼できます。<br><a class="home-text-link" href="/results/">会社・免許・公開実績を見る →</a></p>
-  <div class="people-v2-sell" id="company-cases-title"><h3>磐田市で家・土地の売却をお考えの方へ</h3><p>住み替えのための売却から相続・空き家まで相談を受け、仲介を行っています。売ることを決めた方も、まず価格や準備を知りたい方もご相談ください。<br><a class="home-text-link" href="/results/">売却相談の進め方・仲介成約事例を見る →</a></p></div>
+  <a class="pv2-bn tel" id="place-title" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'place'})"><span><strong>☎ 0538-31-3308</strong><small>受付9〜18時（水曜・日曜は予約制）</small></span></a>
+  <a class="pv2-bn light" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AF%8C%E5%A3%AB%E3%83%B6%E4%B8%98%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9+%E7%A3%90%E7%94%B0%E5%B8%82%E8%A6%8B%E4%BB%985789-1" target="_blank" rel="noopener"><span><strong>富士ヶ丘サービス株式会社</strong><small>磐田市見付5789番地1｜来店・メール・電話で相談できます</small></span></a>
+  <a class="pv2-bn" href="/results/"><span><strong>会社・免許・公開実績</strong><small>遠方にお住まいのご家族からも依頼できます</small></span></a>
+  <a class="pv2-bn" id="company-cases-title" href="/results/"><span><strong>売却相談の進め方・成約事例</strong><small>住み替え・相続・空き家の売却に対応</small></span></a>
   </div></div>
 </div></section>
 <section class="home-self-help" id="resources" aria-labelledby="resources-title"><div class="wrap"><p class="eyebrow">自分で整理したい方へ</p><h2 id="resources-title">自分で整理するための資料</h2><span id="home-scenes-title"></span><div class="home-resource-groups" aria-label="相談前に使える資料" id="home-memo-title"><details class="home-resource-group"><summary>片付け・解体を考える</summary><nav><a href="/jikka/katazuke-kaitai/memo/?entry=home">片付け・解体の費用比較メモ →</a><a href="/jikka/katazuke-kaitai/hikaku/?entry=home">費用の比較資料の見本 →</a><a href="/jikka/katazuke-kaitai/?entry=home">片付け・解体前の相談室 →</a></nav></details><details class="home-resource-group"><summary>帰省・空き家の確認</summary><nav><a href="/jikka/visit-memo/?entry=home">帰省で使う現地確認メモ →</a><a href="/guide/old-house-first-check/">古い家を確認する順番 →</a><a href="/guide/house-with-belongings/">家財が残る家の確認 →</a></nav></details><details class="home-resource-group"><summary>相続・悩みから整理</summary><nav><a href="/shindan/">悩みから選ぶ無料診断 →</a><a href="/souzoku-quiz/">相続を6問で確認する →</a></nav></details></div><details class="home-more-resources"><summary>ガイド・ブログなど、詳しい情報を探す</summary><nav aria-label="詳しく知りたい方へ"><a href="/jikka-guide/">実家ガイド</a><a href="/karte/cases/">相談の論点100テーマ</a><a href="/voices/">会社のお客様の声</a><a href="/blog/">不動産ブログ</a><a href="/rent/">売らずに貸す</a><a href="/jikka/">実家じまい相談室</a><a href="/souzoku/">相続不動産相談室</a><a href="/from-temple/">菩提寺と実家の確認</a><a href="/column/ryote/">両手仲介について</a><a href="/areas/">対応地域</a><a href="/guide/iwata-fukuroi-6checks/">地域ごとの6つの確認</a></nav><nav aria-label="カルテの詳しい確認項目"><a href="/karte/about/owner/">誰の家か</a><a href="/karte/about/property/">どんな家・土地か</a><a href="/karte/about/next-steps/">次に何をするか</a><a href="/karte/about/owner/details/registered-owner/">登記上の所有者</a><a href="/karte/about/owner/details/co-ownership-share/">共有持分</a><a href="/karte/about/owner/details/inheritance-registration/">相続登記の状態</a><a href="/karte/about/owner/details/land-building-owner-difference/">土地と建物の所有者</a><a href="/karte/about/next-steps/details/act-first/">先に対応すること</a><a href="/karte/about/next-steps/details/check-before-decision/">判断前に確認すること</a><a href="/karte/about/next-steps/details/can-wait/">急がなくてよいこと</a><a href="/karte/about/next-steps/details/ask-specialist/">専門家へ聞くこと</a></nav></details><details class="home-more-resources"><summary id="new-home-town-title">住み替え先の新築住宅を探す</summary>    <nav aria-label="磐田市の町別新築住宅" style="display:flex;flex-wrap:wrap;gap:12px">
