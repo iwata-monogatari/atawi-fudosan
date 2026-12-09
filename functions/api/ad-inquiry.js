@@ -1,6 +1,6 @@
 // 広告掲載・掲載情報についてのお問い合わせ受付 (Cloudflare Pages Function)
 //
-// 送信元ページ: https://daigaku.atawi.link/operator/ （大学生活のはじめ方。別ドメインからの送信なので CORS を許可する）
+// 送信元ページ: https://daigaku.atawi.link/operator/ （大学生活のはじめ方）、https://chuju.atawi.link/operator/ （中学受験のはじめ方。別ドメインからの送信なので CORS を許可する）
 // 通知メールは rent-inquiry.js と同じ Resend アカウントで会社アドレスへ送る。
 //
 // Pages プロジェクトの環境変数（rent-inquiry と共用）:
@@ -11,7 +11,10 @@
 
 const DEFAULT_MAIL_TO = 'fudosan@fujigaoka-service.co.jp';
 const DEFAULT_MAIL_FROM = '大学生活のはじめ方 <info@atawi.link>';
-const ALLOWED_ORIGINS = ['https://daigaku.atawi.link'];
+const ALLOWED_ORIGINS = ['https://daigaku.atawi.link', 'https://chuju.atawi.link'];
+// 送信元ごとのサイト名（件名・差出人に使う。chuju = 中学受験のはじめ方）
+const SITE_NAMES = { 'https://daigaku.atawi.link': '大学生活のはじめ方', 'https://chuju.atawi.link': '中学受験のはじめ方' };
+const siteName = (request) => SITE_NAMES[request.headers.get('Origin') || ''] || '大学生活のはじめ方';
 
 function cors(request) {
   const origin = request.headers.get('Origin') || '';
@@ -90,9 +93,9 @@ export async function onRequestPost(context) {
     return json(request, { ok: false, error: 'mail_not_configured' }, 502);
   }
   const payload = {
-    from: env.AD_MAIL_FROM || DEFAULT_MAIL_FROM,
+    from: env.AD_MAIL_FROM || (siteName(request) + ' <info@atawi.link>'),
     to: [env.MAIL_TO || DEFAULT_MAIL_TO],
-    subject: '【大学生活のはじめ方】' + (clip(data.kind, 24) || 'お問い合わせ') + '／' + (clip(data.org, 30) || clip(data.name, 30)),
+    subject: '【' + siteName(request) + '】' + (clip(data.kind, 24) || 'お問い合わせ') + '／' + (clip(data.org, 30) || clip(data.name, 30)),
     text: buildMailText(data, meta),
     reply_to: mail,
   };
