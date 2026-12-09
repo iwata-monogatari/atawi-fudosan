@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">接道義務の2つの数字</title>
+<desc id="d">道路の幅員と、敷地が接する長さをまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#eef4fb"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1f5fa8">接道義務の2つの数字</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1f5fa8">道路の幅員</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">原則として幅員4メートル以上</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">建築基準法42条の道路であること</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1f5fa8">敷地が接する長さ</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">道路に2メートル以上接する</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">途中で細くなれば認められない</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1f5fa8"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">満たさないとき</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">43条2項の認定・許可の道</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">特定行政庁が支障なしと認める場合</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">自動車のみの道路や高架の道路などは、接道の対象から除かれます。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：建築基準法第42条・第43条をもとに作成</text>
+</g></svg>
