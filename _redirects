@@ -4,3 +4,5 @@
 /area/iwata/           /areas/iwata/     301
 /area/fukuroi/         /areas/fukuroi/   301
 /tools/*               /404.html          404
+/blog/20261127-ekkyou-baikyaku/  /blog/20261118-ekkyo-kyokai-kakusho-baikyaku/  301
+/blog/20261127-ekkyou-baikyaku/*  /blog/20261118-ekkyo-kyokai-kakusho-baikyaku/  301

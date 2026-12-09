@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <!-- ブログ記事と /blog/ ハブ。_tools/sync-blog-seo.mjs がここに追記する（sitemap.xml ではない） -->
-  <url><loc>https://fudosan.atawi.link/blog/</loc><lastmod>2026-11-09</lastmod><image:image><image:loc>https://fudosan.atawi.link/blog/20260723-ohitorisama-jikka-souzoku/cover.jpg</image:loc><image:title>cover.jpg</image:title></image:image><image:image><image:loc>https://fudosan.atawi.link/blog/20260722-jikka-seizen-zouyo/cover.jpg</image:loc><image:title>cover.jpg</image:title></image:image><image:image><image:loc>https://fudosan.atawi.link/blog/20260722-kyoyu-meigi-jikka/cover.jpg</image:loc><image:title>cover.jpg</image:title></image:image></url>
+  <url><loc>https://fudosan.atawi.link/blog/</loc><lastmod>2026-12-09</lastmod><image:image><image:loc>https://fudosan.atawi.link/blog/20260723-ohitorisama-jikka-souzoku/cover.jpg</image:loc><image:title>cover.jpg</image:title></image:image><image:image><image:loc>https://fudosan.atawi.link/blog/20260722-jikka-seizen-zouyo/cover.jpg</image:loc><image:title>cover.jpg</image:title></image:image><image:image><image:loc>https://fudosan.atawi.link/blog/20260722-kyoyu-meigi-jikka/cover.jpg</image:loc><image:title>cover.jpg</image:title></image:image></url>
   <url><loc>https://fudosan.atawi.link/blog/20260714-kokko-kizoku-3nen/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20260714-obon-kazoku-kaigi/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20260715-3000man-kikan-otoshiana/</loc><lastmod>2026-10-29</lastmod></url>
@@ -429,7 +429,7 @@
   <url><loc>https://fudosan.atawi.link/blog/20261119-dojo-osen-setsumei-baikyaku/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20261119-teiki-shakuya-saikeiyaku-baikyaku/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20261119-kyokai-himeiji-baikyaku/</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://fudosan.atawi.link/blog/20261118-ekkyo-kyokai-kakusho-baikyaku/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://fudosan.atawi.link/blog/20261118-ekkyo-kyokai-kakusho-baikyaku/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20261118-shido-futan-kussaku-baikyaku/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20261118-fukurochi-inyochi-tsuko-baikyaku/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20261118-shakuchi-koshinryo-baikyaku/</loc><lastmod>2026-11-18</lastmod></url>
@@ -474,7 +474,6 @@
   <url><loc>https://fudosan.atawi.link/blog/20261127-inshizei-keigen-baikyaku/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20261127-bariafree-kaishu-genzei-baikyaku/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20261127-hatakaochi-baikyaku/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://fudosan.atawi.link/blog/20261127-ekkyou-baikyaku/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20261127-chousei-kuiki-baikyaku/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20261127-kenpei-yoseki-over-baikyaku/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://fudosan.atawi.link/blog/20261128-naiken-baikyaku/</loc><lastmod>2026-11-28</lastmod></url>
