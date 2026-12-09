@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">住宅用の法定耐用年数</title>
+<desc id="d">構造別の年数をまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#fdf3e7"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#a85b12">住宅用の法定耐用年数</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#e3c493"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#a85b12">木造・合成樹脂造</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">住宅用は22年</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">事務所用は24年</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#a87f4a" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#e3c493"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#a85b12">軽量鉄骨造</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">骨格材の肉厚3mm以下は19年</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">3mm超4mm以下は27年</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#a87f4a" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#a85b12"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">鉄筋コンクリート造</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">住宅用は47年</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">事務所用は50年・店舗用は39年</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">年数は用途でも変わります。用途の判定は使う目的と状況によります。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：減価償却資産の耐用年数等に関する省令 別表第一をもとに作成</text>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">確定測量の流れ</title>
+<desc id="d">資料調査から確定測量図までの流れをまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#eef4fb"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1f5fa8">確定測量の流れ</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1f5fa8">資料調査・現地調査</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">登記簿・公図・地積測量図を調べる</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">現地の境界標や塀を確認する</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1f5fa8">境界立会い・境界標の設置</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">隣の人に立会ってもらう</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">合意した位置に境界標を設置する</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1f5fa8"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">確定測量図の作成</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">測量の結果を図面にする</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">隣地の人の確認印をもらう</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">隣の人と話し合える場合は、まず確定測量を検討します。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：土地家屋調査士の業務と法務局の筆界特定制度の案内をもとに作成</text>
+</g></svg>
