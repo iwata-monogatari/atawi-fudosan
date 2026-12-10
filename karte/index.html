@@ -345,6 +345,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
   .apply{padding:40px 0}
 }
 @media(max-width:360px){.site-global-header__mark{display:none!important}}
+.pick-group{border:0;padding:0;margin:0 0 14px}.pick-group legend{font-weight:700;margin-bottom:6px}.pick-group label{display:flex;gap:8px;align-items:center;margin:6px 0;font-weight:400}
 </style>
   <link rel="stylesheet" href="/assets/site-header.css?v=20261010-mobile">
 <!-- Google tag (gtag.js) -->
@@ -388,7 +389,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
   </div>
 </header>
 
-<main id="main-content"><section class="hero karte-apply-hero"><div class="wrap"><div><p class="eyebrow">富士ヶ丘サービスの、ふじがおか実家カルテ</p><h1>実家の価格と、先に確認することを整理します。</h1><p>「実家カルテ」は、価格の目安・確認すること・次にすることをまとめた資料です。売却を決めていなくても無料で依頼できます。</p><a class="home-text-link" href="/karte/sample/" onclick="trackEvent('sample_open_click',{location:'hero'})">届くカルテの見本を見る →</a><div class="customer-phone-entry"><a href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'hero'})">まず電話で相談する <span>0538-31-3308</span></a><small>受付9〜18時（水曜・日曜は予約制）</small></div></div><div class="karte-apply-person"><img src="/assets/photos/oishi-sign-portrait.jpg" alt="担当宅建士 大石浩之。看板とそろえたスーツ姿の上半身写真" width="308" height="208"><p>担当 大石浩之<br><a href="/#person-title">普段の姿と担当者紹介 →</a></p></div></div></section>
+<main id="main-content"><section class="hero karte-apply-hero"><div class="wrap"><div><p class="eyebrow">富士ヶ丘サービスの、ふじがおか実家カルテ</p><h1>実家の価格と、先に確認することを整理します。</h1><p>「実家カルテ」は、価格の目安・確認すること・次にすることをまとめた資料です。売却を決めていなくても無料で依頼できます。</p><a class="home-text-link" href="/karte/sample/" onclick="trackEvent('sample_open_click',{location:'hero'})">届くカルテの見本を見る →</a><div class="customer-phone-entry"><a href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'hero'})">まず電話で相談する <span>0538-31-3308</span></a><small>受付9〜18時（水曜定休）</small></div></div><div class="karte-apply-person"><img src="/assets/photos/oishi-sign-portrait.jpg" alt="担当宅建士 大石浩之。看板とそろえたスーツ姿の上半身写真" width="308" height="208"><p>担当 大石浩之<br><a href="/#person-title">普段の姿と担当者紹介 →</a></p></div></div></section>
 <div class="wrap application-terms-wrap">  <section class="application-terms" id="contact-flow" aria-labelledby="contact-flow-title">
     <h3 id="contact-flow-title">料金とお渡しまで</h3>
     <p data-karte-policy="pricing"><strong>実家カルテに関する当社のサービスは、基本全額無料です。当社から請求するのは仲介手数料のみです。</strong></p>
@@ -401,7 +402,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
     </details>
       <a class="home-text-link" href="#apply">申込みへ進む →</a>
   </section></div>
-<section class="apply" id="apply" aria-labelledby="applyHeading"><div class="wrap"><div class="application-line"><a href="/karte/line/" onclick="trackEvent('line_guide_click',{location:'apply_entry'})">LINEで申し込む <small>送る文面と手順を確認する →</small></a></div><form class="consultation-form apply-box address-apply-box" id="unifiedApply" onsubmit="submitUnifiedKarte(event)" novalidate>
+<section class="apply" id="apply" aria-labelledby="applyHeading"><div class="wrap"><div class="application-line"><a href="/karte/line/" onclick="trackEvent('line_guide_click',{location:'apply_entry'})">LINEで申し込む <small>送る文面と手順を確認する →</small></a><p class="form-note">入力が面倒な方は、<strong>固定資産税の課税明細書の写真をLINEで送るだけ</strong>でも依頼できます。所在・地番は当社で読み取ります。</p></div><form class="consultation-form apply-box address-apply-box" id="unifiedApply" onsubmit="submitUnifiedKarte(event)" novalidate>
   <h2 id="applyHeading">実家カルテを無料で依頼する</h2>
   <section id="moriIntakeContext" class="form-assurance" hidden aria-labelledby="moriIntakeTitle">
     <h3 id="moriIntakeTitle">森町ライフハックからのご相談</h3>
@@ -418,7 +419,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
     <p class="field-error" id="cityError" role="alert"></p>
   </div>
   <div class="f"><label for="town">町名 <span class="req">必須</span></label><input type="text" id="town" required autocomplete="address-level3" aria-describedby="addrError" placeholder="例：見付"><p class="field-error" id="addrError" role="alert"></p></div>
-  <div class="f"><label for="addressDetail">番地・地番 <span class="req">必須</span></label><input type="text" id="addressDetail" required aria-describedby="addressDetailHelp addressDetailError" autocomplete="street-address" placeholder="例：5789番地1 または 1丁目2番3号"><input type="hidden" id="addr" value=""><p class="form-note" id="addressDetailHelp">物件を特定して調査するため、番地・地番まで必要です。<br><strong>番地・地番が分からない方へ</strong><br><a href="/assets/property-tax-statement-example.html" target="_blank" rel="noopener" style="display:block;max-width:560px;margin:10px 0 14px;color:#125b78"><picture><source media="(max-width: 600px)" srcset="/assets/property-tax-statement-example-mobile.svg" width="480" height="640"><img src="/assets/property-tax-statement-example.svg" alt="課税明細書の架空の見本。土地の所在（所在地）と地番を太枠と矢印で示し、ここが所在地・地番ですと表示。例の地番123番4は枝番4まで入力します。" width="720" height="600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:10px"></picture><span style="display:block;margin-top:5px;padding:8px 0;font-size:16px;line-height:1.5;text-decoration:underline;font-weight:700">見本図を大きく見る（別タブ）</span></a>① 納税通知書に同封・添付された「固定資産税の課税明細書」を開きます。<br>② 「土地」の一覧で、相談する物件の<strong>「所在（所在地）」「地番」</strong>を確認します。欄名は自治体によって異なります。<br>③ 地番が「123番4」なら、枝番の「4」まで入力してください。<br>※ 通知書の宛先住所や「家屋番号」と取り違えないようご注意ください。書類が手元にない・読み取れない場合は、物件がある市町の固定資産税担当窓口へ確認方法をご相談ください。</p><p class="field-error" id="addressDetailError" role="alert"></p></div>
+  <div class="f"><label for="addressDetail">番地・地番 <span class="req">必須</span></label><input type="text" id="addressDetail" required aria-describedby="addressDetailHelp addressDetailError" autocomplete="street-address" placeholder="例：5789番地1 または 1丁目2番3号"><input type="hidden" id="addr" value=""><p class="form-note" id="addressDetailHelp">物件を特定して調査するため、番地・地番まで必要です。<br><strong>ふだんの住所の番地（例：1丁目2番3号）でも受け付けます。</strong>地番は当社で調べます。<br><strong>番地・地番が分からない方へ</strong><br><a href="/assets/property-tax-statement-example.html" target="_blank" rel="noopener" style="display:block;max-width:560px;margin:10px 0 14px;color:#125b78"><picture><source media="(max-width: 600px)" srcset="/assets/property-tax-statement-example-mobile.svg" width="480" height="640"><img src="/assets/property-tax-statement-example.svg" alt="課税明細書の架空の見本。土地の所在（所在地）と地番を太枠と矢印で示し、ここが所在地・地番ですと表示。例の地番123番4は枝番4まで入力します。" width="720" height="600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:10px"></picture><span style="display:block;margin-top:5px;padding:8px 0;font-size:16px;line-height:1.5;text-decoration:underline;font-weight:700">見本図を大きく見る（別タブ）</span></a>① 納税通知書に同封・添付された「固定資産税の課税明細書」を開きます。<br>② 「土地」の一覧で、相談する物件の<strong>「所在（所在地）」「地番」</strong>を確認します。欄名は自治体によって異なります。<br>③ 地番が「123番4」なら、枝番の「4」まで入力してください。<br>※ 通知書の宛先住所や「家屋番号」と取り違えないようご注意ください。書類が手元にない・読み取れない場合は、物件がある市町の固定資産税担当窓口へ確認方法をご相談ください。</p><p class="field-error" id="addressDetailError" role="alert"></p></div>
 
   <p id="specialContext" class="apply-lead" hidden></p>
   <div class="contact-choice route-email" id="addressContact" tabindex="-1">
@@ -431,10 +432,10 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
   <p id="applySituationSummary" class="form-context" aria-live="polite" hidden>状況は未選択です。そのまま依頼できます。</p>
   <details class="form-optional" id="optionalInfo"><summary>相談内容などを添える <span class="optional-label">任意</span></summary><div class="optional-fields">
 
-    <div class="f"><label for="formSituation">現在の状況 <span class="optional-label">任意</span></label><select id="formSituation" onchange="setFormSituation(this.value)"><option value="">選択しない</option><option value="care">親が施設へ入居・転居した</option><option value="inheritance">相続した・相続を控えている</option><option value="vacant">空き家を管理している</option><option value="undecided">売るか残すか決まっていない</option></select></div>
+    <fieldset class="f pick-group" id="situationPicks"><legend>現在の状況（複数チェックできます） <span class="optional-label">任意</span></legend><label><input type="checkbox" name="situationPick" value="care"> 親が施設へ入居・転居した</label><label><input type="checkbox" name="situationPick" value="inheritance"> 相続した・相続を控えている</label><label><input type="checkbox" name="situationPick" value="vacant"> 空き家を管理している</label><label><input type="checkbox" name="situationPick" value="undecided"> 売るか残すか決まっていない</label></fieldset><div class="f" hidden><label for="formSituation">現在の状況</label><select id="formSituation" onchange="setFormSituation(this.value)"><option value="">選択しない</option><option value="care">親が施設へ入居・転居した</option><option value="inheritance">相続した・相続を控えている</option><option value="vacant">空き家を管理している</option><option value="undecided">売るか残すか決まっていない</option></select></div>
     <fieldset class="f prop-choice" id="propChoice"><legend>調べたい家 <span class="optional-label">任意</span></legend><label><input type="radio" name="property" value="jikka" checked><span>実家・親の家</span></label><label><input type="radio" name="property" value="jitaku"><span>今お住まいのご自宅</span></label></fieldset>
     <div class="f"><label for="applicantName">お名前 <span class="optional-label">任意</span></label><input type="text" id="applicantName" autocomplete="name" maxlength="80"></div>
-    <div class="f"><label for="consultationMessage">相談メモ <span class="optional-label">任意・500文字まで</span></label><textarea id="consultationMessage" maxlength="500" rows="3" placeholder="家族で迷っていることなど。空欄でも依頼できます。"></textarea></div><div class="f"><label for="specialConcern">相談したいこと <span class="optional-label">任意</span></label><select id="specialConcern"><option value="">選択しない</option><option value="belongings">荷物が残っている</option><option value="demolition">解体するか迷っている</option><option value="distant">遠方で管理が難しい</option><option value="care">親の施設入居後の家</option><option value="garden">庭木・残置物が気になる</option><option value="undecided">まだ決まっていない</option></select></div><div class="f"><label for="specialRelation">家との関係 <span class="optional-label">任意</span></label><select id="specialRelation"><option value="">選択しない</option><option>所有者本人</option><option>所有者の家族</option><option>相続人</option><option>その他・分からない</option></select></div><div class="f"><label for="specialTiming">希望時期 <span class="optional-label">任意</span></label><select id="specialTiming"><option value="">選択しない</option><option>なるべく早く相談したい</option><option>3か月以内を目安に考えたい</option><option>半年以内を目安に考えたい</option><option>まだ決まっていない</option></select></div>
+    <div class="f"><label for="consultationMessage">相談メモ <span class="optional-label">任意・500文字まで</span></label><textarea id="consultationMessage" maxlength="500" rows="3" placeholder="家族で迷っていることなど。空欄でも依頼できます。"></textarea></div><fieldset class="f pick-group" id="concernPicks"><legend>相談したいこと（複数チェックできます） <span class="optional-label">任意</span></legend><label><input type="checkbox" name="concernPick" value="belongings"> 荷物が残っている</label><label><input type="checkbox" name="concernPick" value="demolition"> 解体するか迷っている</label><label><input type="checkbox" name="concernPick" value="distant"> 遠方で管理が難しい</label><label><input type="checkbox" name="concernPick" value="care"> 親の施設入居後の家</label><label><input type="checkbox" name="concernPick" value="garden"> 庭木・残置物が気になる</label><label><input type="checkbox" name="concernPick" value="undecided"> まだ決まっていない</label></fieldset><div class="f" hidden><label for="specialConcern">相談したいこと</label><select id="specialConcern"><option value="">選択しない</option><option value="belongings">荷物が残っている</option><option value="demolition">解体するか迷っている</option><option value="distant">遠方で管理が難しい</option><option value="care">親の施設入居後の家</option><option value="garden">庭木・残置物が気になる</option><option value="undecided">まだ決まっていない</option></select></div><div class="f"><label for="specialRelation">家との関係 <span class="optional-label">任意</span></label><select id="specialRelation"><option value="">選択しない</option><option>所有者本人</option><option>所有者の家族</option><option>相続人</option><option>その他・分からない</option></select></div><div class="f"><label for="specialTiming">希望時期 <span class="optional-label">任意</span></label><select id="specialTiming"><option value="">選択しない</option><option>なるべく早く相談したい</option><option>3か月以内を目安に考えたい</option><option>半年以内を目安に考えたい</option><option>まだ決まっていない</option></select></div>
   </div></details>
           <section id="memoHandoff" class="jm-form-handoff" hidden aria-labelledby="memoHandoffTitle">
           <h3 id="memoHandoffTitle">引き継いだ比較メモ</h3>
@@ -455,10 +456,10 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
 
   <p class="form-note"><a href="#contact-flow">料金・受取り時期を確認する</a></p>
   <div class="form-honeypot" aria-hidden="true"><label for="company">会社名（入力不要）</label><input type="text" id="company" name="company" tabindex="-1" autocomplete="off"></div>
-  <label class="privacy-check route-privacy"><input type="checkbox" id="privacy" required aria-describedby="privacyError"><span><span class="privacy-main"><a href="/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意します</span><span class="privacy-note">住所・連絡先は受付・調査・お渡し・ご相談対応に利用します。詳しくは方針をご確認ください。</span></span></label><p class="field-error" id="privacyError" role="alert"></p>
+  <label class="privacy-check route-privacy"><input type="checkbox" id="privacy" required checked aria-describedby="privacyError"><span><span class="privacy-main"><a href="/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意します</span><span class="privacy-note">住所・連絡先は受付・調査・お渡し・ご相談対応に利用します。詳しくは方針をご確認ください。</span></span></label><p class="field-error" id="privacyError" role="alert"></p>
   <p id="applyMsg" role="status" style="display:none"></p>
   <div class="apply-actions"><button class="btn btn-sun" type="submit" id="applyBtn">この内容で実家カルテを依頼する</button></div>
-</form><div class="apply-shared-line"><p>入力が難しい方は、お電話でも受け付けます。</p><a class="home-text-link" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'apply_shared'})">電話 0538-31-3308</a><small>受付9〜18時（水曜・日曜は予約制）</small></div></div></section>
+</form><div class="apply-shared-line"><p>入力が難しい方は、お電話でも受け付けます。</p><a class="home-text-link" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'apply_shared'})">電話 0538-31-3308</a><small>受付9〜18時（水曜定休）</small></div></div></section>
 <section class="karte-help-links"><div class="wrap"><h2>申込み前に確認したい方へ</h2><nav aria-label="サービスの詳しい情報"><a href="/karte/sample/">カルテ見本</a><a href="/faq/">費用・連絡のFAQ</a><a href="/areas/">対応地域</a><a href="/results/">実例と運営情報</a><a href="/karte/about/property/details/additional-investigation/">追加調査の考え方</a></nav></div></section><section aria-label="LINEで不動産相談" style="max-width:820px;margin:32px auto;padding:24px;background:#effaf3;border:1px solid #b5d9c2;border-radius:12px;color:#193d2a;box-sizing:border-box"><h2 style="font-size:22px;line-height:1.5">実家・空き家・土地のことで迷っていませんか？</h2><p>売るか決めていない段階からご相談いただけます。富士ヶ丘サービス不動産事業部の大石浩之が内容を確認して返信します。</p><p><a href="https://lin.ee/ZL9hXHf" data-track-click="line-consult" style="display:inline-block;background:#087c38;color:white;padding:14px 20px;border-radius:8px;text-decoration:none;font-weight:bold">実家・空き家についてLINEで相談</a></p><p>個別の物件相談は、物件の市町村・町名・番地（地番）と返信先をお知らせください。このトークで返信を希望する場合は「このLINE」と記入できます。相談したいこともお書き添えください。</p></section><section class="section section-soft"><div class="wrap"><h2>査定額と、貸す場合の手残りを比べる</h2><p>査定書を手元に、売却・賃貸・保有を家族で比べられます。</p><p><a class="text-link" href="https://syakuya.net/guide/sell-or-rent/">3つの選択肢と家族用比較シート →</a></p></div></section>
 </main>
 <aside class="supervisor-note" aria-label="監修・運営者" style="background:#f4f7f9;border-top:1px solid #dde5ea;padding:20px 16px;font-size:13px;line-height:1.8;color:#46545c">
@@ -507,6 +508,20 @@ function setFormSituation(key){
   document.getElementById('applySituationSummary').textContent = selectedSituation ? '選択中：' + SITUATION_LABEL[selectedSituation] + '。この状況と入力内容を担当者へ伝えます。' : '状況は未選択です。そのまま依頼できます。';
 }
 if(selectedSituation){ document.getElementById('formSituation').value=selectedSituation; setFormSituation(selectedSituation); }
+function pickedValues(name){ return Array.prototype.map.call(document.querySelectorAll('input[name="'+name+'"]:checked'), function(x){ return x.value; }); }
+function pickedLabels(name){ return Array.prototype.map.call(document.querySelectorAll('input[name="'+name+'"]:checked'), function(x){ return x.parentNode.textContent.trim(); }); }
+function syncPick(name, selectId){
+  var first = pickedValues(name)[0] || '';
+  var sel = document.getElementById(selectId);
+  if (sel.value !== first) { sel.value = first; sel.dispatchEvent(new Event('change')); }
+}
+(function(){
+  var pairs = [['situationPick','formSituation'],['concernPick','specialConcern']];
+  document.addEventListener('change', function(e){ pairs.forEach(function(p){ if (e.target && e.target.name === p[0]) syncPick(p[0], p[1]); }); });
+  function preset(){ pairs.forEach(function(p){ var v=document.getElementById(p[1]).value; if(v){ var box=document.querySelector('input[name="'+p[0]+'"][value="'+v+'"]'); if(box) box.checked=true; } }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', preset); else preset();
+  window.addEventListener('load', preset);
+})();
 function trackEvent(name, extra) {
   if (window.fgaMeasurement) { window.fgaMeasurement.track(name, Object.assign({page_version:'operations-usability-v1'}, extra || {})); }
 }
@@ -735,11 +750,11 @@ async function submitUnifiedKarte(event) {
     var intakeResult = await window.karteRequest.send(KARTE_API, {
         addr: addr, name: applicantName, mail: contactMethod === 'email' ? mail : '', tel: contactMethod === 'phone' ? window.karteRequest.normalizePhone(tel) : '', company: company,
         property: PROPERTY_LABEL[prop] || prop,
-        situation: SITUATION_LABEL[selectedSituation] || '',
+        situation: (pickedValues('situationPick').map(function(k){return SITUATION_LABEL[k];}).join('／')) || SITUATION_LABEL[selectedSituation] || '',
         appraisal: '机上の価格目安を標準提供',
         follow: contactMethod === 'email' ? 'メールで回答希望' : '電話で初回連絡希望',
         body: consultationMessage,
-        topic: [selectedAreaTopic, special.topic].filter(Boolean).join('／'), entry: special.entry || '', special: special.special || '',
+        topic: [selectedAreaTopic].concat(pickedLabels('concernPick').length ? pickedLabels('concernPick') : [special.topic]).filter(Boolean).join('／'), entry: special.entry || '', special: special.special || '',
         rel: document.getElementById('specialRelation').value,
         stage: document.getElementById('specialTiming').value,
         source: 'karte/address', pageUrl: location.href, referrer: document.referrer,

@@ -40,7 +40,7 @@ function header(p) {
 </div></header>`;
 }
 function footer() {
-  return `<footer class="lp-footer"><div class="lp-wrap"><p>富士ヶ丘サービス株式会社<br>静岡県磐田市見付5789番地1｜静岡県知事(2)第14083号<br>宅地建物取引士 大石浩之（静岡県知事 第027186号）</p><p>${link('tel:0538-31-3308', '0538-31-3308')}｜9:00〜18:00（水曜・日曜は予約制）</p><p>${link('/lp/', '悩み別の相談入口')}　${link('/privacy/', 'プライバシーポリシー')}　${link('/', '総合案内')}</p></div></footer>`;
+  return `<footer class="lp-footer"><div class="lp-wrap"><p>富士ヶ丘サービス株式会社<br>静岡県磐田市見付5789番地1｜静岡県知事(2)第14083号<br>宅地建物取引士 大石浩之（静岡県知事 第027186号）</p><p>${link('tel:0538-31-3308', '0538-31-3308')}｜9:00〜18:00（水曜定休）</p><p>${link('/lp/', '悩み別の相談入口')}　${link('/privacy/', 'プライバシーポリシー')}　${link('/', '総合案内')}</p></div></footer>`;
 }
 function comparison() {
   return `<section class="lp-section lp-section--tint" aria-labelledby="options-title"><div class="lp-wrap"><p class="lp-kicker">ご家族に合う選択肢を</p><h2 id="options-title">価格だけでなく、費用とこれからの予定を比べます。</h2><div class="lp-option-grid">
@@ -70,7 +70,7 @@ function form(p) {
 <p id="lpError" class="lp-error" role="alert" tabindex="-1" hidden></p>
 <button class="lp-btn lp-submit" id="lpSubmit" type="submit">${esc(p.submit)}</button>
 <p class="lp-form-note">初回連絡は原則2営業日以内。${esc(servicePolicy.copy.shortDelivery)} ${esc(servicePolicy.copy.pricing)} ${esc(servicePolicy.copy.externalCosts)}</p>
-<p class="lp-form-fallback">入力が難しい場合は ${link('https://line.me/R/ti/p/%40531nwfsc', 'LINEで相談', 'data-lp-event="lp_line_click" data-location="lp_form"')} ／ ${link('tel:0538-31-3308', '電話：0538-31-3308', 'data-lp-event="lp_phone_click" data-location="lp_form"')}<br><span class="lp-small">電話受付 9:00〜18:00（水曜・日曜は予約制）</span></p>
+<p class="lp-form-fallback">入力が難しい場合は ${link('https://line.me/R/ti/p/%40531nwfsc', 'LINEで相談', 'data-lp-event="lp_line_click" data-location="lp_form"')} ／ ${link('tel:0538-31-3308', '電話：0538-31-3308', 'data-lp-event="lp_phone_click" data-location="lp_form"')}<br><span class="lp-small">電話受付 9:00〜18:00（水曜定休）</span></p>
 </form></div></section>`;
 }
 function render(p) {

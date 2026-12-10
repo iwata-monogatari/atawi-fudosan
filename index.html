@@ -992,7 +992,7 @@ footer a:hover{color:#fff}
       <a href="/areas/">対応地域</a>
       <a href="/#apply" onclick="trackEvent('karte_apply_click',{location:'nav'})">無料で申し込む</a>
     </nav>
-    <a class="header-phone" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'header'})">☎ 0538-31-3308 <small>9〜18時（水曜・日曜は予約制）</small></a>
+    <a class="header-phone" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'header'})">☎ 0538-31-3308 <small>9〜18時（水曜定休）</small></a>
     <a class="header-direct" href="#apply" onclick="trackEvent('karte_apply_click',{location:'header'})">無料で依頼</a>
     <details class="mobile-menu">
       <summary aria-label="メニューを開く">メニュー</summary>
@@ -1022,7 +1022,7 @@ footer a:hover{color:#fff}
         <a class="btn btn-sun" href="#apply" data-funnel-route="address" data-funnel-location="hero_direct" onclick="trackEvent('karte_apply_click',{location:'hero_direct'})">無料で実家カルテを依頼</a>
         <a class="btn btn-ghost" href="/karte/sample/" onclick="trackEvent('sample_open_click',{location:'hero_direct'})">カルテの見本を見る</a>
       </div>
-      <div class="customer-phone-entry"><a href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'hero_direct'})">まず電話で相談する <span>0538-31-3308</span></a><small>受付9〜18時（水曜・日曜は予約制）</small></div>
+      <div class="customer-phone-entry"><a href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'hero_direct'})">まず電話で相談する <span>0538-31-3308</span></a><small>受付9〜18時（水曜定休）</small></div>
       <div class="hero-help"><p class="hero-reassurance">売却を決めていなくても利用できます。</p>
       <a class="hero-terms-link" href="#contact-flow">費用・受取り時期 →</a></div>
       </div>
@@ -1109,7 +1109,7 @@ footer a:hover{color:#fff}
 
   </div>
   <div class="f"><label for="town">町名 <span class="req">必須</span></label><input type="text" id="town" required autocomplete="address-level3" aria-describedby="addrError" placeholder="例：見付"><p class="field-error" id="addrError" role="alert"></p></div>
-  <div class="f"><label for="addressDetail">番地・地番 <span class="req">必須</span></label><input type="text" id="addressDetail" required aria-describedby="addressDetailHelp addressDetailError" autocomplete="street-address" placeholder="例：5789番地1 または 1丁目2番3号"><input type="hidden" id="addr" value=""><p class="form-note" id="addressDetailHelp">物件を特定して調査するため、番地・地番まで必要です。<br><strong>番地・地番が分からない方へ</strong><br><a href="/assets/property-tax-statement-example.html" target="_blank" rel="noopener" style="display:block;max-width:560px;margin:10px 0 14px;color:#125b78"><picture><source media="(max-width: 600px)" srcset="/assets/property-tax-statement-example-mobile.svg" width="480" height="640"><img src="/assets/property-tax-statement-example.svg" alt="課税明細書の架空の見本。土地の所在（所在地）と地番を太枠と矢印で示し、ここが所在地・地番ですと表示。例の地番123番4は枝番4まで入力します。" width="720" height="600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:10px"></picture><span style="display:block;margin-top:5px;padding:8px 0;font-size:16px;line-height:1.5;text-decoration:underline;font-weight:700">見本図を大きく見る（別タブ）</span></a>① 納税通知書に同封・添付された「固定資産税の課税明細書」を開きます。<br>② 「土地」の一覧で、相談する物件の<strong>「所在（所在地）」「地番」</strong>を確認します。欄名は自治体によって異なります。<br>③ 地番が「123番4」なら、枝番の「4」まで入力してください。<br>※ 通知書の宛先住所や「家屋番号」と取り違えないようご注意ください。書類が手元にない・読み取れない場合は、物件がある市町の固定資産税担当窓口へ確認方法をご相談ください。</p><p class="field-error" id="addressDetailError" role="alert"></p></div>
+  <div class="f"><label for="addressDetail">番地・地番 <span class="req">必須</span></label><input type="text" id="addressDetail" required aria-describedby="addressDetailHelp addressDetailError" autocomplete="street-address" placeholder="例：5789番地1 または 1丁目2番3号"><input type="hidden" id="addr" value=""><p class="form-note" id="addressDetailHelp">物件を特定して調査するため、番地・地番まで必要です。<br><strong>ふだんの住所の番地（例：1丁目2番3号）でも受け付けます。</strong>地番は当社で調べます。<br><strong>番地・地番が分からない方へ</strong><br><a href="/assets/property-tax-statement-example.html" target="_blank" rel="noopener" style="display:block;max-width:560px;margin:10px 0 14px;color:#125b78"><picture><source media="(max-width: 600px)" srcset="/assets/property-tax-statement-example-mobile.svg" width="480" height="640"><img src="/assets/property-tax-statement-example.svg" alt="課税明細書の架空の見本。土地の所在（所在地）と地番を太枠と矢印で示し、ここが所在地・地番ですと表示。例の地番123番4は枝番4まで入力します。" width="720" height="600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:10px"></picture><span style="display:block;margin-top:5px;padding:8px 0;font-size:16px;line-height:1.5;text-decoration:underline;font-weight:700">見本図を大きく見る（別タブ）</span></a>① 納税通知書に同封・添付された「固定資産税の課税明細書」を開きます。<br>② 「土地」の一覧で、相談する物件の<strong>「所在（所在地）」「地番」</strong>を確認します。欄名は自治体によって異なります。<br>③ 地番が「123番4」なら、枝番の「4」まで入力してください。<br>※ 通知書の宛先住所や「家屋番号」と取り違えないようご注意ください。書類が手元にない・読み取れない場合は、物件がある市町の固定資産税担当窓口へ確認方法をご相談ください。</p><p class="field-error" id="addressDetailError" role="alert"></p></div>
 
   <p class="address-transfer-status" id="addressTransferStatus" role="status">住所を引き継ぎました。メールまたは電話を1つ入力してください。</p>
   <div class="contact-choice route-email" id="addressContact" tabindex="-1">
@@ -1133,7 +1133,7 @@ footer a:hover{color:#fff}
   <label class="privacy-check route-privacy"><input type="checkbox" id="privacy" required aria-describedby="privacyError"><span><span class="privacy-main"><a href="/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意します</span><span class="privacy-note">住所・連絡先は受付・調査・お渡し・ご相談対応に利用します。詳しくは方針をご確認ください。</span></span></label><p class="field-error" id="privacyError" role="alert"></p>
   <p id="applyMsg" role="status" style="display:none"></p>
   <div class="apply-actions"><button class="btn btn-sun" type="submit" id="applyBtn">この内容で実家カルテを依頼する</button></div>
-</form></div><div class="apply-shared-line"><p>入力が難しい方は、お電話でも受け付けます。</p><a class="home-text-link" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'apply_shared'})">電話 0538-31-3308</a><small>受付9〜18時（水曜・日曜は予約制）</small></div></div></section>
+</form></div><div class="apply-shared-line"><p>入力が難しい方は、お電話でも受け付けます。</p><a class="home-text-link" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'apply_shared'})">電話 0538-31-3308</a><small>受付9〜18時（水曜定休）</small></div></div></section>
 <section class="home-people" aria-labelledby="person-title"><div class="wrap">
   <h2 id="person-title">担当者と相談場所</h2>
   <style>
@@ -1154,7 +1154,7 @@ footer a:hover{color:#fff}
   <div class="people-v2">
   <figure><img src="/assets/photos/office-staff.webp" alt="富士ヶ丘サービス不動産部門のスタッフ3名。中央が宅地建物取引士の大石浩之" width="880" height="660" loading="lazy" decoding="async"><figcaption>宅地建物取引士<b>大石 浩之</b>（静岡県知事 第027186号）ほか</figcaption></figure>
   <div class="people-v2-body">
-  <a class="pv2-bn tel" id="place-title" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'place'})"><span><strong>☎ 0538-31-3308</strong><small>受付9〜18時（水曜・日曜は予約制）</small></span></a>
+  <a class="pv2-bn tel" id="place-title" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'place'})"><span><strong>☎ 0538-31-3308</strong><small>受付9〜18時（水曜定休）</small></span></a>
   <a class="pv2-bn light" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AF%8C%E5%A3%AB%E3%83%B6%E4%B8%98%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9+%E7%A3%90%E7%94%B0%E5%B8%82%E8%A6%8B%E4%BB%985789-1" target="_blank" rel="noopener"><span><strong>富士ヶ丘サービス株式会社</strong><small>磐田市見付5789番地1｜来店・メール・電話で相談できます</small></span></a>
   <a class="pv2-bn" href="/results/"><span><strong>会社・免許・公開実績</strong><small>遠方にお住まいのご家族からも依頼できます</small></span></a>
   <a class="pv2-bn" id="company-cases-title" href="/results/"><span><strong>売却相談の進め方・成約事例</strong><small>住み替え・相続・空き家の売却に対応</small></span></a>
@@ -1268,7 +1268,7 @@ footer a:hover{color:#fff}
   <div class="dcv-inner">
     <p class="dcv-copy">作成・必要な確認は無料｜実家カルテ<small>市町村・町名・番地（地番）と連絡先が必要です。</small></p>
     <div class="dcv-actions">
-      <a class="tel" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'dcv'})">☎ 0538-31-3308（9〜18時／水曜・日曜は予約制）</a>
+      <a class="tel" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'dcv'})">☎ 0538-31-3308（9〜18時／水曜定休）</a>
       <a class="btn btn-line" href="/karte/line/" onclick="trackEvent('line_guide_click',{location:'dcv'})">LINE</a>
       <a class="btn btn-sun" href="#apply" onclick="trackEvent('karte_apply_click',{location:'dcv'})">無料で依頼する</a>
     </div>
@@ -1277,7 +1277,7 @@ footer a:hover{color:#fff}
 
 <div class="mcv" id="mcv">
   <a class="k" href="#apply" onclick="trackEvent('karte_apply_click',{location:'mcv'})">無料で依頼<small>売却未定でも可</small></a>
-  <a class="t" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'mcv'})">電話する<small>9〜18時（水曜・日曜は予約制）</small></a>
+  <a class="t" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'mcv'})">電話する<small>9〜18時（水曜定休）</small></a>
   <a class="l" href="/karte/line/" onclick="trackEvent('line_guide_click',{location:'mcv'})">LINE<small>一般相談</small></a>
 </div>
 
@@ -1293,13 +1293,13 @@ footer a:hover{color:#fff}
   var htel=document.querySelector('.header-phone');
   if(htel){
     htel.classList.add('is-closed');
-    htel.innerHTML='☎ 0538-31-3308 <small>受付9〜18時（水曜・日曜は予約制）</small>';
+    htel.innerHTML='☎ 0538-31-3308 <small>受付9〜18時（水曜定休）</small>';
   }
   var mcv=document.querySelector('.mcv');
   if(mcv){
     mcv.classList.add('is-closed');
     var t=mcv.querySelector('.t'), l=mcv.querySelector('.l');
-    if(t){t.innerHTML='電話<small>9〜18時（水曜・日曜は予約制）</small>';}
+    if(t){t.innerHTML='電話<small>9〜18時（水曜定休）</small>';}
     if(l){l.innerHTML='LINEで相談<small>24時間受付</small>';}
   }
   var dcv=document.getElementById('dcv');
@@ -1310,7 +1310,7 @@ footer a:hover{color:#fff}
   if(dcopy){dcopy.innerHTML='作成・必要な確認は無料｜実家カルテ<small>いまは営業時間外です。LINEなら24時間受付、原則2営業日以内にご連絡します。</small>';}
   var assist=document.querySelector('.phone-assist');
   if(assist){
-    assist.textContent='いまは営業時間外です。LINEなら24時間受付、原則2営業日以内にご連絡します（電話は9〜18時、水曜・日曜は予約制）。';
+    assist.textContent='いまは営業時間外です。LINEなら24時間受付、原則2営業日以内にご連絡します（電話は9〜18時、水曜定休）。';
     var a=document.createElement('a');
     a.href='/karte/line/';
     a.textContent='LINEで相談する';
