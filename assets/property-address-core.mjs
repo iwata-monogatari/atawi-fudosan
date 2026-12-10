@@ -1,5 +1,5 @@
 // Presence/format check only: this does not verify a property against a registry.
-export const addressMessage = '物件を特定して調査するため、町名に続く番地・地番まで入力してください（例：5789番地1）。不明な場合は固定資産税の課税明細書や登記書類でご確認ください。';
+export const addressMessage = '物件を特定して調査するため、町名に続く番地・地番まで入力してください（例：5789番地1）。郵便が届く住所の番地をそのまま入力できます。手元で確認できない場合は固定資産税の課税明細書や登記書類でご確認ください。';
 
 function normalize(value) {
   return typeof value === 'string' ? value.normalize('NFKC').trim().replace(/[‐‑‒–—―ー−]/g, '-') : '';

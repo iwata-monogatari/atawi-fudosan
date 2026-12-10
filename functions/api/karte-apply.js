@@ -58,6 +58,7 @@ const FIELD_LABELS = [
   ['rel', '物件とのご関係'],
   ['topic', '相談内容'],
   ['follow', '初回連絡の希望'],
+  ['listing', '依頼一覧への掲載'],
   ['stage', '検討状況'],
   ['body', 'メモ・自由記入'],
   ['area', 'エリア'],
