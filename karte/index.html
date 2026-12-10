@@ -397,7 +397,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
     <p><b>PDF：</b>必要な情報と送付先が<strong>そろった日の翌々日まで</strong>に、メール・LINEで送ります。土日も数えます。</p>
     <details class="operation-details"><summary>料金の詳細・日数の数え方</summary>
       <p data-karte-policy="freeServices">相談、カルテ作成、価格の目安の整理、必要な資料の取得、現地確認・訪問査定・役所確認、カルテの質問・修正・再発行・家族への同送に、当社の料金はかかりません。必要な資料の取得実費も当社が負担します。</p><p data-karte-policy="externalCosts">税金や、外部事業者・専門家へ依頼する登記・測量・解体等の業務費用は、お客様が各支払先へ直接支払います。業務内容と見積もりを事前に確認してから依頼します。</p><p data-karte-policy="noSaleCondition">無料利用の条件として、仲介契約や売却をお願いすることはありません。</p><p><a href="/faq/#cost" target="_blank" rel="noopener">詳しい費用</a></p>
-      <p>初回連絡は受付日の翌営業日から数え、水曜・日曜・臨時休業日は除きます。PDFは必要な情報と送付先を確認してから作成し、そろった日の翌日を1日目と数えます。</p>
+      <p>初回連絡は受付日の翌営業日から数え、水曜・臨時休業日は除きます。PDFは必要な情報と送付先を確認してから作成し、そろった日の翌日を1日目と数えます。</p>
       <div class="delivery-example"><p><strong>PDF送付日の例</strong>：金曜に必要な情報と送付先がそろった場合</p><ol><li><b>金曜</b><span>確認がそろう日</span><small>この日は数えません</small></li><li><b>土曜</b><span>1日目</span></li><li><b>日曜まで</b><span>PDFを送付</span><small>2日目・土日も数える</small></li></ol></div>
     </details>
       <a class="home-text-link" href="#apply">申込みへ進む →</a>
@@ -830,7 +830,7 @@ document.addEventListener('click', function (event) { var el = event.target.clos
   if (typeof window.fgaOpenHours === 'undefined') {
     var jst = new Date(Date.now() + (new Date().getTimezoneOffset() * 60000) + 9 * 3600000);
     var day = jst.getDay();
-    window.fgaOpenHours = day !== 0 && day !== 3 && jst.getHours() >= 9 && jst.getHours() < 18;
+    window.fgaOpenHours = day !== 3 && jst.getHours() >= 9 && jst.getHours() < 18;
   }
   if (window.fgaOpenHours !== false) { return; }
   var bar = document.querySelector('.mcv');

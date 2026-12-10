@@ -214,7 +214,7 @@ async function main() {
     const date = jstDate(ts);
     const day = date.getUTCDay();
     const h = date.getUTCHours();
-    return day !== 0 && day !== 3 && h >= OPEN_FROM && h < OPEN_TO;
+    return day !== 3 && h >= OPEN_FROM && h < OPEN_TO;
   };
   const bands = new Map([
     ['営業時間内(9-18時)', { visitors: new Set(), cv: {}, any: new Set() }],
@@ -232,7 +232,7 @@ async function main() {
       }
     }
   }
-  console.log('\n--- 営業時間内(9-18時JST、水曜・日曜を除く) / 時間外 ---');
+  console.log('\n--- 営業時間内(9-18時JST、水曜を除く) / 時間外 ---');
   console.log('※ 両方の帯で行動した訪問者は両方に数える。');
   const bandHead = ['帯', '広告訪問', '電話', 'LINE', 'フォーム', '合算CV', 'CV率'];
   const bandTable = [...bands].map(([name, b]) => [
