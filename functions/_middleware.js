@@ -1,3 +1,4 @@
+import {withNetwork} from '../shared/site-network/network-directory.mjs';
 async function fetchFooter(context) {
   const path = new URL(context.request.url).pathname;
   const compact = ["/", "/karte/", "/karte/sample/", "/karte/line/", "/results/", "/faq/", "/privacy/", "/karte/results/iwata-farmland-202609/", "/karte/results/iwata-house-202510/"].includes(path);
@@ -33,7 +34,7 @@ export function headerStylesheetHref(href) {
   return url.pathname + url.search + url.hash;
 }
 
-export async function onRequest(context) {
+async function onRequestOriginal(context) {
   const url = new URL(context.request.url);
 
   // The administration shell uses no analytics or injected public footer.
@@ -110,4 +111,8 @@ export async function onRequest(context) {
       },
     })
     .transform(response);
+}
+
+export async function onRequest(context) {
+  return withNetwork(context, () => onRequestOriginal(context));
 }

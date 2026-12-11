@@ -3,11 +3,13 @@ const assert=require('node:assert/strict');
 const vm=require('node:vm');
 const fs=require('node:fs');
 const path=require('node:path');
-const source=fs.readFileSync(path.join(__dirname,'../functions/_middleware.js'),'utf8');
+// This unit harness exercises the existing header/footer adapter. The outer shared
+// directory is tested with the real HTMLRewriter in the network integration suite.
+const source=fs.readFileSync(path.join(__dirname,'../functions/_middleware.js'),'utf8').replace(/^import \{withNetwork\}[^\n]*\n/,'');
 function load(){
  const handlers=[];
  class HTMLRewriter {on(selector,handler){handlers.push({selector,handler});return this}transform(response){return response}}
- const ctx={URL,Response,HTMLRewriter};vm.createContext(ctx);vm.runInContext(source.replaceAll('export ', '')+'\nthis.route=onRequest;this.rewrite=headerStylesheetHref;',ctx);
+ const ctx={URL,Response,HTMLRewriter};vm.createContext(ctx);vm.runInContext(source.replaceAll('export ', '')+'\nthis.route=onRequestOriginal;this.rewrite=headerStylesheetHref;',ctx);
  return {...ctx,handlers};
 }
 test('existing header CSS references get one fresh version and preserve other query data',()=>{
