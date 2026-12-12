@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">オープンハウスの進め方</title>
+<desc id="d">開催のしかた・売主の準備・終わったあとをまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#eef4fb"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1f5fa8">オープンハウスの進め方</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1f5fa8">開催のしかた</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">週末に公開・予約不要の自由見学</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">内覧会は予約制で1組ずつ案内</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1f5fa8">売主の準備</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">掃除と片付け・貴重品の管理</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">ペットの対応・近隣への配慮</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1f5fa8"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">終わったあと</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">来場者の声を聞く</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">価格と条件の見直し</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">広告は実際の条件と違う表示をしてはいけない（宅建業法）。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：宅地建物取引業法をもとに作成</text>
+</g></svg>
