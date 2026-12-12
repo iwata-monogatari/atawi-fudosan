@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">購入前に確かめる書類</title>
+<desc id="d">管理規約・長期修繕計画・重要事項調査報告書をまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#eef4fb"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1f5fa8">購入前に確かめる書類</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1f5fa8">管理規約・議事録</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">管理組合の運営と使用のルール</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">ペット・リフォームの制限</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1f5fa8">長期修繕計画・決算書</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">30年以上の修繕の計画と費用</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">積立金の残高と値上げ予定</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1f5fa8"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">重要事項調査報告書</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">管理費・積立金の月額と滞納</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">借入金の有無</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">積立金が計画より不足しているマンションは36.6%。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：国土交通省のマンション総合調査などをもとに作成</text>
+</g></svg>

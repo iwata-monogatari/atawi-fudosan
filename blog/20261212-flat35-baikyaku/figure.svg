@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">フラット35の条件</title>
+<desc id="d">借入額・借入期間・金利と返済の条件をまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#eef4fb"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1f5fa8">フラット35の条件</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1f5fa8">借入額</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">100万円以上1億2,000万円以下</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">建設費・購入価額の範囲内</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1f5fa8">借入期間</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">15年以上35年以内</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">完済時の年齢が80歳未満</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1f5fa8"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">金利・返済</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">全期間固定金利</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">年収400万円未満は返済負担率30%以下</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">2026年4月から限度額は8,000万円から1億2,000万円に引き上げ。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：住宅金融支援機構と国土交通省の公表資料をもとに作成</text>
+</g></svg>
