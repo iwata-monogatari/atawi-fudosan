@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">地価公示の読み方</title>
+<desc id="d">地価公示の仕組みと、売値の目安の出し方をまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#eef4fb"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1f5fa8">地価公示の読み方</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1f5fa8">仕組み</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">毎年1月1日時点の価格</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">標準地の正常な価格を公表</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#a9c6e3"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1f5fa8">調べ方</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">不動産情報ライブラリで検索</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">近くの標準地を探す</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#5b84ad" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1f5fa8"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">目安の出し方</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">公示価格に面積を掛ける</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">形・道路・相場で調整する</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">公示価格は標準地の価格で、自分の土地の価格ではない。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：国土交通省 地価公示の資料をもとに作成</text>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">合筆登記の条件と手順</title>
+<desc id="d">合筆できる条件と、申請の手順をまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#fdf3e7"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#b45f06">合筆登記の条件と手順</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#e8c39a"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#b45f06">合筆できる条件</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">互いに接している土地</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">地目・地番区域・所有者が同じ</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#c98a4b" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#e8c39a"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#b45f06">手順</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">登記事項証明書で条件を確認</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">土地家屋調査士へ依頼して申請</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#c98a4b" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#b45f06"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">費用</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">登録免許税は1個につき1,000円</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">調査士の報酬は別途かかる</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">条件を満たさない合筆はできない（不動産登記法第41条）。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：法務局の合筆登記申請書記載例をもとに作成</text>
+</g></svg>

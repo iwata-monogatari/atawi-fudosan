@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="596" viewBox="0 0 400 596" role="img" aria-labelledby="t d">
+<title id="t">鑑定評価の3つの手法</title>
+<desc id="d">鑑定評価で使われる3つの手法をまとめる。</desc>
+<rect width="400" height="596" rx="18" fill="#eaf5ee"/>
+<g font-family="Yu Gothic,Meiryo,sans-serif">
+<text x="24" y="44" font-size="25" font-weight="bold" fill="#1e7a4c">鑑定評価の3つの手法</text>
+<rect x="20" y="72" width="360" height="136" rx="12" fill="#fff" stroke="#a3d2b6"/>
+<text x="36" y="108" font-size="24" font-weight="bold" fill="#1e7a4c">原価法</text>
+<text x="36" y="148" font-size="20" fill="#1e3f55">建て直す費用を求める</text>
+<text x="36" y="176" font-size="20" fill="#1e3f55">古くなった分を差し引く</text>
+<path d="M200 211v12m-5-5 5 5 5-5" fill="none" stroke="#5da87e" stroke-width="2"/>
+<rect x="20" y="225" width="360" height="136" rx="12" fill="#fff" stroke="#a3d2b6"/>
+<text x="36" y="261" font-size="24" font-weight="bold" fill="#1e7a4c">取引事例比較法</text>
+<text x="36" y="301" font-size="20" fill="#1e3f55">似た取引事例を集める</text>
+<text x="36" y="329" font-size="20" fill="#1e3f55">時期や条件の違いを補正する</text>
+<path d="M200 364v12m-5-5 5 5 5-5" fill="none" stroke="#5da87e" stroke-width="2"/>
+<rect x="20" y="378" width="360" height="136" rx="12" fill="#1e7a4c"/>
+<text x="36" y="414" font-size="24" font-weight="bold" fill="#fff">収益還元法</text>
+<text x="36" y="454" font-size="20" font-weight="bold" fill="#fff">家賃などの収益に着目する</text>
+<text x="36" y="482" font-size="20" font-weight="bold" fill="#fff">将来の純収益を現在価値に直す</text>
+<text x="24" y="550" font-size="20" fill="#1e3f55">鑑定評価は不動産鑑定士が鑑定評価基準にもとづいて行う。</text>
+<text x="24" y="578" font-size="20" fill="#4e7288">出典：国土交通省 不動産鑑定評価基準をもとに作成</text>
+</g></svg>
