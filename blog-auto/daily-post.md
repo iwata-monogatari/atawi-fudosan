@@ -109,7 +109,7 @@ cp blog/20260811-kouyou-youheki-jikka/index.html blog/{slug}/index.html
 
 | 箇所 | 内容 |
 |---|---|
-| `<title>` | 「◯◯──△△【磐田市◯◯】｜大石の不動産ブログ」 |
+| `<title>` | 「◯◯──△△【磐田市◯◯】｜大石の不動産ブログ｜ATAWI FUDOSAN」 |
 | `meta description` | 130〜200字。制度名と数値を入れる |
 | `canonical` / `og:url` / BreadcrumbList | すべて `https://fudosan.atawi.link/blog/{slug}/` |
 | `og:image` | `https://fudosan.atawi.link/blog/{slug}/cover.jpg` |

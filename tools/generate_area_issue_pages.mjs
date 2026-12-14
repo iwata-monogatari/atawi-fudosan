@@ -164,7 +164,7 @@ function pageHtml(cityKey, issueKey) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(issue.title(city))}</title>
+<title>${esc(issue.title(city))}｜ATAWI FUDOSAN</title>
 <meta name="description" content="${esc(issue.description(city))}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="article">

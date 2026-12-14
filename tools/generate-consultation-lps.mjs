@@ -22,7 +22,7 @@ function head(title, description, path, schema) {
   return `<!doctype html>
 <html lang="ja"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)}｜富士ヶ丘サービス</title>
+<title>${esc(title)}｜ATAWI FUDOSAN</title>
 <meta name="description" content="${esc(description)}"><link rel="canonical" href="${origin}${path}">
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${origin}${path}"><meta property="og:image" content="${origin}/og-image.png">
 <meta name="theme-color" content="#0B3C5D"><link rel="icon" href="/favicon.ico">

@@ -193,7 +193,7 @@ function page({ file, title, description, eyebrow, h1, lead, body, breadcrumb, f
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${esc(title)}</title>
+  <title>${esc(title)}｜ATAWI FUDOSAN</title>
   <meta name="description" content="${esc(description)}">
   <meta name="theme-color" content="#315d78">
   <link rel="canonical" href="${esc(url)}">
