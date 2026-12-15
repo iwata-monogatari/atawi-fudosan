@@ -1164,6 +1164,50 @@
       "url": "https://fudosan.atawi.link/blog/20261104-jikka-pasokon-kaishu/",
       "published_slug": "20261104-jikka-pasokon-kaishu",
       "published_date": "2026-11-04"
+    },
+    {
+      "id": "fukuroi-asaba-okuyami-madoguchi",
+      "status": "published",
+      "district": "袋井市浅羽",
+      "title_hint": "親を亡くした後の手続きは浅羽支所で──おくやみ窓口の予約と実家の名義確認",
+      "angle": "2026年11月2日開設のおくやみワンストップ窓口（約80手続き、予約電話、9時から16時）と、相続登記・課税明細の地番確認をつなげる。",
+      "check_words": [
+        "おくやみ",
+        "浅羽支所"
+      ],
+      "sources": [
+        "袋井市 おくやみワンストップ窓口",
+        "袋井市 窓口開庁時間変更",
+        "法務省 相続登記"
+      ],
+      "cover": {
+        "line1": "親を亡くした後の、",
+        "line2": "手続きは浅羽で。",
+        "sub": "袋井市浅羽・おくやみ窓口の予約と実家の名義確認"
+      },
+      "published_slug": "20261215-fukuroi-asaba-okuyami-madoguchi"
+    },
+    {
+      "id": "morimachi-ichinomiya-akiya-bank-hojo",
+      "status": "published",
+      "district": "森町一宮",
+      "title_hint": "空き家バンクの補助40万円と2年登録──改修・残置物処分の損得計算",
+      "angle": "森町補助は改修30万円・残置物10万円。2年以上登録意思と交付決定後着手、年20万円の維持費が損得の境目。",
+      "check_words": [
+        "森町",
+        "空き家バンク",
+        "補助40万円"
+      ],
+      "sources": [
+        "森町 空き家等利活用推進支援事業費補助金交付要綱",
+        "森町 令和8年度当初予算案概要"
+      ],
+      "cover": {
+        "line1": "補助40万円と、",
+        "line2": "2年登録の損得。",
+        "sub": "森町一宮・空き家バンク改修と残置物処分の補助"
+      },
+      "published_slug": "20261215-morimachi-ichinomiya-akiya-bank-hojo"
     }
   ]
 }
