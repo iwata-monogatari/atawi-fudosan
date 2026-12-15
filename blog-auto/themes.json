@@ -1208,6 +1208,50 @@
         "sub": "森町一宮・空き家バンク改修と残置物処分の補助"
       },
       "published_slug": "20261215-morimachi-ichinomiya-akiya-bank-hojo"
+    },
+    {
+      "id": "iwata-mitsuke-mokuzo-iten-jokyaku",
+      "status": "published",
+      "district": "磐田市見付",
+      "title_hint": "古い木造の実家を壊して住み替える──移転10万円と除却23％の併用計算",
+      "angle": "木造住宅移転事業10万円と除却助成23％上限40万円の併用で最大50万円。除却費約174万円が上限の境目、契約前申請と2月28日完了報告。",
+      "check_words": [
+        "木造住宅移転",
+        "除却23％",
+        "見付"
+      ],
+      "sources": [
+        "磐田市 建築物等耐震改修促進事業費補助金交付要綱",
+        "静岡県立図書館 東海道見付宿の助郷"
+      ],
+      "cover": {
+        "line1": "壊して住み替える、",
+        "line2": "補助は最大50万円。",
+        "sub": "磐田市見付・移転10万円と除却23％の併用計算"
+      },
+      "published_slug": "20261215-iwata-mitsuke-mokuzo-iten-jokyaku"
+    },
+    {
+      "id": "fukuroi-kasahara-shoene-kaishu",
+      "status": "published",
+      "district": "袋井市笠原",
+      "title_hint": "省エネ改修の補助は設計から──2月末完了に間に合うかの逆算",
+      "angle": "設計38万8千円・工事102万5千円・加算込み最大195万3千円。設計確認を挟み2月末完了まで75日、設備モデル工事費と1回限り条件。",
+      "check_words": [
+        "省エネ改修",
+        "笠原",
+        "設計確認"
+      ],
+      "sources": [
+        "袋井市 住宅の省エネ改修に関する補助制度",
+        "袋井市 住宅省エネ改修推進事業費補助金交付要綱"
+      ],
+      "cover": {
+        "line1": "省エネ改修は、",
+        "line2": "設計から逆算する。",
+        "sub": "袋井市笠原・最大195万3千円と2月末完了"
+      },
+      "published_slug": "20261215-fukuroi-kasahara-shoene-kaishu"
     }
   ]
 }
