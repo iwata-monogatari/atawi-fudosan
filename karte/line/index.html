@@ -67,9 +67,9 @@ footer{padding:32px 20px;text-align:center;font-size:13px;color:#5b7488}
     <li><h2>送る文面をコピー</h2><label for="lineMessage">最初に送る文面</label><textarea id="lineMessage" rows="5" readonly>実家カルテを希望します。
 物件の市町村：
 町名：
-番地・地番（必須）：
+番地・地番（必須）：（写真を添付する場合は「写真添付」と記入）
 返信先（このトークでよければ「このLINE」）：</textarea><button type="button" id="copyLineMessage" hidden>文面をコピーする</button><p id="copyLineStatus" role="status" aria-live="polite"></p></li>
-    <li><h2>LINEを開き、トークで送信</h2><p>必要に応じて友だち追加し、コピーした文面に<strong>物件の市町村・町名・番地（地番）と返信先</strong>を記入して送信してください。物件を特定して調査するため、番地・地番まで必要です。不明な場合は固定資産税の課税明細書や登記書類でご確認ください。</p><a class="line-open" href="https://line.me/R/ti/p/%40531nwfsc" onclick="trackEvent('line_click',{location:'line_guide'})">LINEを開く</a><p class="line-note">友だち追加だけでは、物件の情報は届きません。トークでの送信まで進めてください。</p></li>
+    <li><h2>LINEを開き、トークで送信</h2><p>必要に応じて友だち追加し、コピーした文面に<strong>物件の市町村・町名・番地（地番）と返信先</strong>を記入して送信してください。物件を特定して調査するため、番地・地番まで必要です。不明な場合は固定資産税の課税明細書や登記書類でご確認ください。</p><p class="line-note"><strong>番地・地番を入力できないときは、固定資産税の課税明細書の写真を添付してください。</strong>土地の「所在」と「地番」が読める部分を送っていただければ、当社が読み取ります。返信先は、同じトークでよければ「このLINE」と記入してください。</p><a class="line-open" href="https://line.me/R/ti/p/%40531nwfsc" onclick="trackEvent('line_click',{location:'line_guide'})">LINEを開く</a><p class="line-note">友だち追加だけでは、物件の情報は届きません。トークでの送信まで進めてください。</p></li>
     <li><h2>担当者からの連絡を待つ</h2><p>初回連絡は<strong>原則2営業日以内</strong>。必要な情報とPDFの送付先を確認します。</p><p>PDFは、確認が<strong>そろった日の翌々日まで</strong>に送ります（土日も数えます）。内容・ページ数は物件によって変わります。</p><a href="/faq/#delivery">日数の数え方を確認する →</a></li>
   </ol>
   <p class="line-note">実家カルテに関する当社のサービスは、基本全額無料です。当社から請求するのは仲介手数料のみです。税金や、外部事業者・専門家へ依頼する登記・測量・解体等の業務費用は、お客様が各支払先へ直接支払います。業務内容と見積もりを事前に確認してから依頼します。<a href="/faq/#cost">無料の範囲を確認する</a></p>
@@ -78,7 +78,7 @@ footer{padding:32px 20px;text-align:center;font-size:13px;color:#5b7488}
 </main>
 <footer>富士ヶ丘サービス株式会社｜磐田市見付5789番地1</footer>
 <script src="/assets/consultation-measurement.js?v=20261014-ops"></script>
-<script src="/assets/karte-line.js?v=20261101-address"></script>
+<script src="/assets/karte-line.js?v=20261216-address-photo"></script>
 <script>function trackEvent(name,extra){if(window.fgaMeasurement)window.fgaMeasurement.track(name,Object.assign({page_version:'customer-journey-v1'},extra||{}));}</script>
 <script defer src="https://fujigaoka-analytics-worker.hiroyukio0122.workers.dev/tracker.js" data-site="atawi-fudosan" onload="window.fgaMeasurement &amp;&amp; window.fgaMeasurement.flush()"></script>
 <script defer src="/assets/mori-intake.js?v=20261021b"></script>
