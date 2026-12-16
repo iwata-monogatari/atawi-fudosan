@@ -374,6 +374,8 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
 #unifiedApply{scroll-margin-top:90px}#unifiedApply .kStep{font-size:18px;color:#07584e;margin:16px 0 12px;scroll-margin-top:100px}
 #unifiedApply .kStep b{font-size:14px;background:#e7f4ef;border-radius:6px;padding:5px 8px;margin-right:8px}
 #unifiedApply .kPanel[hidden],#unifiedApply .kNext[hidden]{display:none!important}
+#unifiedApply .kAddressGuide summary{cursor:pointer;padding:12px 0;color:#07584e;text-decoration:underline;font-weight:600}
+#unifiedApply #addressDetail{scroll-margin-top:100px}
 #unifiedApply .kPanel{min-width:0;width:100%}
 #unifiedApply .kBack{background:white;border:1px solid #64817d;border-radius:8px;color:#194743;padding:11px;font-size:15px;cursor:pointer}
 </style>
@@ -401,7 +403,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
   </div>
 </header>
 
-<main id="main-content"><section class="hero karte-apply-hero"><div class="wrap"><div><p class="eyebrow">富士ヶ丘サービスの、ふじがおか実家カルテ</p><h1>実家を売るか、残すか。<br>まず、いくらで売れそうか知りたい。</h1><p>親御さんの施設入居や相続で空き家になったら、片付けや解体を決める前にご相談ください。磐田市で介護と不動産に携わる宅建士の大石浩之が、価格の目安と確認する順番を家族で読めるPDFにまとめます。</p>
+<main id="main-content"><section class="hero karte-apply-hero"><div class="wrap"><div><p class="eyebrow">富士ヶ丘サービスの、ふじがおか実家カルテ</p><h1>実家を売るか、残すか。<br>まず、いくらで売れそうか知りたい。</h1><p>親御さんの施設入居や相続で空き家になったら、片付けや解体を決める前にご相談ください。磐田市で介護と不動産に携わる宅建士の大石浩之が、価格の目安と、名義・土地・道路について確認する順番を家族で読めるPDFにまとめます。</p>
 <a id="karteStart" href="#unifiedApply" data-stage="cta_click" data-track="mcv_apply_click">無料で実家カルテを依頼する →</a>
 <p>売却・仲介契約の義務はありません。初回の連絡はメールを選べます。</p>
 <a id="kSample" href="/karte/sample/" onclick="trackEvent('sample_open_click',{location:'hero'})"><img src="/assets/karte-preview.svg" width="497" height="702" alt="実家カルテの構成見本"><span><strong>届くカルテの見本を見る →</strong><br>価格の目安と根拠<br>名義や道路の確認点<br>売る場合・残す場合の次の一歩</span></a><div class="customer-phone-entry"><a href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'hero'})">まず電話で相談する <span>0538-31-3308</span></a><small>受付9〜18時（水曜定休）</small></div></div><div class="karte-apply-person"><img src="/assets/photos/oishi-sign-portrait.jpg" alt="担当宅建士 大石浩之。看板とそろえたスーツ姿の上半身写真" width="308" height="208"><p>担当 大石浩之<br><a href="/#person-title">普段の姿と担当者紹介 →</a></p></div></div></section>
@@ -431,7 +433,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
 <div class="kPanel"><h3 class="kStep" tabindex="-1"><b>1 / 3</b>どんな状況ですか？</h3>
     <fieldset class="f pick-group" id="situationPicks"><legend>現在の状況（複数チェックできます） <span class="optional-label">任意</span></legend><label><input type="checkbox" name="situationPick" value="care"> 親が施設へ入居・転居した</label><label><input type="checkbox" name="situationPick" value="inheritance"> 相続した・相続を控えている</label><label><input type="checkbox" name="situationPick" value="vacant"> 空き家を管理している</label><label><input type="checkbox" name="situationPick" value="undecided"> 売るか残すか決まっていない</label></fieldset><div class="f" hidden><label for="formSituation">現在の状況</label><select id="formSituation" onchange="setFormSituation(this.value)"><option value="">選択しない</option><option value="care">親が施設へ入居・転居した</option><option value="inheritance">相続した・相続を控えている</option><option value="vacant">空き家を管理している</option><option value="undecided">売るか残すか決まっていない</option></select></div>
 <button class="kNext" type="button" hidden>物件の住所へ（選択なしでも可）</button></div>
-<div class="kPanel"><h3 class="kStep" tabindex="-1"><b>2 / 3</b>調べたい家の住所</h3><p>普段の住所を番地まで入力できます。地番は当社で調べます。</p>
+<div class="kPanel"><h3 class="kStep" tabindex="-1"><b>2 / 3</b>調べたい家の住所</h3><p>普段の住所を番地まで入力してください。地番は当社で調べます。</p>
 
   <div class="f" id="cityChoice">
     <label for="city">物件の市町村 <span class="req">必須</span></label>
@@ -439,7 +441,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
     <p class="field-error" id="cityError" role="alert"></p>
   </div>
   <div class="f"><label for="town">町名 <span class="req">必須</span></label><input type="text" id="town" required autocomplete="address-level3" aria-describedby="addrError" placeholder="例：見付"><p class="field-error" id="addrError" role="alert"></p></div>
-  <div class="f"><label for="addressDetail">番地・地番 <span class="req">必須</span></label><input type="text" id="addressDetail" required aria-describedby="addressDetailHelp addressDetailError" autocomplete="street-address" placeholder="例：5789番地1 または 1丁目2番3号"><input type="hidden" id="addr" value=""><p class="form-note" id="addressDetailHelp">物件を特定して調査するため、番地・地番まで必要です。<br><strong>ふだんの住所の番地（例：1丁目2番3号）でも受け付けます。</strong>地番は当社で調べます。<br><strong>番地・地番が分からない方へ</strong><br><a href="/assets/property-tax-statement-example.html" target="_blank" rel="noopener" style="display:block;max-width:560px;margin:10px 0 14px;color:#125b78"><picture><source media="(max-width: 600px)" srcset="/assets/property-tax-statement-example-mobile.svg" width="480" height="640"><img src="/assets/property-tax-statement-example.svg" alt="課税明細書の架空の見本。土地の所在（所在地）と地番を太枠と矢印で示し、ここが所在地・地番ですと表示。例の地番123番4は枝番4まで入力します。" width="720" height="600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:10px"></picture><span style="display:block;margin-top:5px;padding:8px 0;font-size:16px;line-height:1.5;text-decoration:underline;font-weight:700">見本図を大きく見る（別タブ）</span></a>① 納税通知書に同封・添付された「固定資産税の課税明細書」を開きます。<br>② 「土地」の一覧で、相談する物件の<strong>「所在（所在地）」「地番」</strong>を確認します。欄名は自治体によって異なります。<br>③ 地番が「123番4」なら、枝番の「4」まで入力してください。<br>※ 通知書の宛先住所や「家屋番号」と取り違えないようご注意ください。書類が手元にない・読み取れない場合は、物件がある市町の固定資産税担当窓口へ確認方法をご相談ください。</p><p class="field-error" id="addressDetailError" role="alert"></p></div>
+  <div class="f"><label for="addressDetail">番地・地番 <span class="req">必須</span></label><input type="text" id="addressDetail" required aria-describedby="addressDetailHelp addressDetailError" autocomplete="street-address" placeholder="例：5789番地1 または 1丁目2番3号"><input type="hidden" id="addr" value=""><p class="field-error" id="addressDetailError" role="alert"></p><p class="form-note" id="addressDetailHelp">物件を特定して調査するため、番地・地番まで必要です。<br><strong>ふだんの住所の番地（例：1丁目2番3号）でも受け付けます。</strong>地番は当社で調べます。<br><strong>番地・地番が分からない方へ</strong><br><a href="/assets/property-tax-statement-example.html" target="_blank" rel="noopener" style="display:block;max-width:560px;margin:10px 0 14px;color:#125b78"><picture><source media="(max-width: 600px)" srcset="/assets/property-tax-statement-example-mobile.svg" width="480" height="640"><img src="/assets/property-tax-statement-example.svg" alt="課税明細書の架空の見本。土地の所在（所在地）と地番を太枠と矢印で示し、ここが所在地・地番ですと表示。例の地番123番4は枝番4まで入力します。" width="720" height="600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:10px"></picture><span style="display:block;margin-top:5px;padding:8px 0;font-size:16px;line-height:1.5;text-decoration:underline;font-weight:700">見本図を大きく見る（別タブ）</span></a>① 納税通知書に同封・添付された「固定資産税の課税明細書」を開きます。<br>② 「土地」の一覧で、相談する物件の<strong>「所在（所在地）」「地番」</strong>を確認します。欄名は自治体によって異なります。<br>③ 地番が「123番4」なら、枝番の「4」まで入力してください。<br>※ 通知書の宛先住所や「家屋番号」と取り違えないようご注意ください。書類が手元にない・読み取れない場合は、物件がある市町の固定資産税担当窓口へ確認方法をご相談ください。</p></div>
 
   <p id="specialContext" class="apply-lead" hidden></p>
 <button type="button" class="kNext" hidden>連絡方法を選ぶ →</button></div>
@@ -723,6 +725,7 @@ async function submitUnifiedKarte(event) {
   if (!window.karteAddress.detailValid(addressDetail) || !window.karteAddress.addressValid(addr)) {
     setFieldError('addressDetailError', window.karteAddress.addressMessage, ['addressDetail']);
     document.getElementById('addressDetail').focus();
+    if (document.getElementById('addressDetail').scrollIntoView) document.getElementById('addressDetail').scrollIntoView({block:'center'});
     trackEvent('form_error_address_detail');
     return;
   }
@@ -864,6 +867,16 @@ document.addEventListener('click', function (event) { var el = event.target.clos
 (function(){
  var f=document.getElementById('unifiedApply'); if(!f || !f.querySelectorAll || !document.createElement)return; var panels=f.querySelectorAll('.kPanel'), current=0;
  if(panels.length!==3)return;
+ // Keep the complete address guidance available when enhancement is unavailable.
+ var help=document.getElementById('addressDetailHelp');
+ if(help && help.parentNode && help.parentNode.insertBefore){
+   var guide=document.createElement('details'), label=document.createElement('summary');
+   label.textContent='番地の調べ方と課税明細書の見本';
+   guide.className='kAddressGuide';
+   guide.appendChild(label);
+   help.parentNode.insertBefore(guide,help);
+   guide.appendChild(help);
+ }
  function show(n,focus){
  current=n;
  panels.forEach(function(p,i){p.hidden=i!==n;});
