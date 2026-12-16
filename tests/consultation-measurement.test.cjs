@@ -231,3 +231,22 @@ test('region topic is shown and included in POST; clearing it or an unknown quer
   assert.equal(payload.topic,mode==='keep'?topic:'');
  }
 });
+test('only company consultation links count, once per type',()=>{
+ const h=harness();let click;
+ h.ctx.document.addEventListener=(k,cb)=>{if(k==='click')click=cb};
+ vm.runInContext(adsCode,h.ctx);
+ for(const href of ['tel:0538374816','https://example.org/?q=lin.ee','https://lin.ee/other','tel:0538-31-3308','tel:0538313308','https://lin.ee/ZL9hXHf','https://lin.ee/ZL9hXHf']){
+   click({target:{closest:()=>({getAttribute:()=>href})}});
+ }
+ assert.deepEqual(h.google.filter(x=>x[1]==='conversion').map(x=>x[2].send_to),['AW-18409604033/1vE2CMi9w-kcEMGHscpE','AW-18409604033/HHW-CMW9w-kcEMGHscpE']);
+});
+test('accepted application without receipt storage queues once before leaving',async()=>{
+ const h=harness();h.ready();h.loadPage();valid(h);
+ vm.runInContext(adsCode,h.ctx);
+ h.ctx.sessionStorage.setItem=()=>{throw Error('disabled')};
+ h.ctx.fetch=async()=>({ok:true,json:async()=>({ok:true})});
+ await h.ctx.submitUnifiedKarte({preventDefault(){}});
+ const events=h.google.filter(x=>x[1]==='conversion');
+ assert.equal(events.length,1);assert.equal(events[0][2].send_to,'AW-18409604033/CMuUCIX0xOkcEMGHscpE');
+ events[0][2].event_callback();assert.equal(h.ctx.location.href,'/karte/thanks/');
+});

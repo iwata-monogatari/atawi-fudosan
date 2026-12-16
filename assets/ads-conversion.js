@@ -93,13 +93,21 @@
     return 'valid';
   }
 
-  function fireConversion(kind) {
+  function fireConversion(kind, done) {
     if (sent[kind]) return;
     var label = CONVERSION_LABELS[kind];
     if (!label) return;              // ラベル未設定のうちは何も送らない
     if (typeof window.gtag !== 'function') return;
-    sent[kind] = true;
-    window.gtag('event', 'conversion', { send_to: AW_ID + '/' + label });
+    var options = { send_to: AW_ID + '/' + label };
+    if (typeof done === 'function') {
+      options.event_callback = done;
+      options.event_timeout = 500;
+    }
+    try {
+      window.gtag('event', 'conversion', options);
+      sent[kind] = true;
+      return true;
+    } catch (_) { return false; }
   }
 
   window.fgaAdsConversion = fireConversion;
@@ -127,9 +135,9 @@
     var link = target && target.closest ? target.closest('a[href]') : null;
     if (!link) return;
     var href = link.getAttribute('href') || '';
-    if (href.indexOf('tel:') === 0) {
+    if (/^tel:(?:0538313308|[+]81538313308)$/i.test(href.replace(/[() .-]/g, ''))) {
       fireConversion('tel');
-    } else if (href.indexOf('line.me') !== -1 || href.indexOf('lin.ee') !== -1) {
+    } else if (/^https:\/\/(?:lin[.]ee\/ZL9hXHf|line[.]me\/R\/ti\/p\/(?:%40|@)531nwfsc)\/?(?:[?#]|$)/i.test(href)) {
       fireConversion('line');
     }
   }, true);
