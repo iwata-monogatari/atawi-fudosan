@@ -365,6 +365,18 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
 <script src="/assets/property-address.js?v=20261101"></script>
 <script src="/assets/karte-request.js?v=20261014-final"></script>
 <link rel="stylesheet" href="/assets/value-clarity.css?v=20261015-journey">
+<style>
+#karteStart,.kNext{display:inline-flex;align-items:center;justify-content:center;background:#07584e;color:white!important;border:0;border-radius:10px;padding:14px 20px;font:bold 17px/1.5 system-ui;text-decoration:none;margin:10px 0;cursor:pointer}
+#karteStart{display:flex;max-width:360px}
+#kSample{display:flex;gap:14px;align-items:center;padding:12px;background:#f4f8f6;color:#124939;border-radius:12px;margin:14px 0;text-decoration:none}
+#kSample img{width:94px;height:auto;box-shadow:0 2px 7px #1223}
+#kSample span{font-size:15px;line-height:1.75}
+#unifiedApply{scroll-margin-top:90px}#unifiedApply .kStep{font-size:18px;color:#07584e;margin:16px 0 12px;scroll-margin-top:100px}
+#unifiedApply .kStep b{font-size:14px;background:#e7f4ef;border-radius:6px;padding:5px 8px;margin-right:8px}
+#unifiedApply .kPanel[hidden],#unifiedApply .kNext[hidden]{display:none!important}
+#unifiedApply .kPanel{min-width:0;width:100%}
+#unifiedApply .kBack{background:white;border:1px solid #64817d;border-radius:8px;color:#194743;padding:11px;font-size:15px;cursor:pointer}
+</style>
 </head>
 <body class="consultation-streamline karte-apply-page customer-usability operations-usability">
 <div class="topbar">介護×不動産の富士ヶ丘サービス｜<mark>実家カルテの当社サービスは基本全額無料</mark></div>
@@ -389,13 +401,17 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
   </div>
 </header>
 
-<main id="main-content"><section class="hero karte-apply-hero"><div class="wrap"><div><p class="eyebrow">富士ヶ丘サービスの、ふじがおか実家カルテ</p><h1>実家の価格と、先に確認することを整理します。</h1><p>「実家カルテ」は、価格の目安・確認すること・次にすることをまとめた資料です。売却を決めていなくても無料で依頼できます。</p><a class="home-text-link" href="/karte/sample/" onclick="trackEvent('sample_open_click',{location:'hero'})">届くカルテの見本を見る →</a><div class="customer-phone-entry"><a href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'hero'})">まず電話で相談する <span>0538-31-3308</span></a><small>受付9〜18時（水曜定休）</small></div></div><div class="karte-apply-person"><img src="/assets/photos/oishi-sign-portrait.jpg" alt="担当宅建士 大石浩之。看板とそろえたスーツ姿の上半身写真" width="308" height="208"><p>担当 大石浩之<br><a href="/#person-title">普段の姿と担当者紹介 →</a></p></div></div></section>
+<main id="main-content"><section class="hero karte-apply-hero"><div class="wrap"><div><p class="eyebrow">富士ヶ丘サービスの、ふじがおか実家カルテ</p><h1>実家を売るか、残すか。<br>まず、いくらで売れそうか知りたい。</h1><p>親御さんの施設入居や相続で空き家になったら、片付けや解体を決める前にご相談ください。磐田市で介護と不動産に携わる宅建士の大石浩之が、価格の目安と確認する順番を家族で読めるPDFにまとめます。</p>
+<a id="karteStart" href="#unifiedApply" data-stage="cta_click" data-track="mcv_apply_click">無料で実家カルテを依頼する →</a>
+<p>売却・仲介契約の義務はありません。初回の連絡はメールを選べます。</p>
+<a id="kSample" href="/karte/sample/" onclick="trackEvent('sample_open_click',{location:'hero'})"><img src="/assets/karte-preview.svg" width="497" height="702" alt="実家カルテの構成見本"><span><strong>届くカルテの見本を見る →</strong><br>価格の目安と根拠<br>名義や道路の確認点<br>売る場合・残す場合の次の一歩</span></a><div class="customer-phone-entry"><a href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'hero'})">まず電話で相談する <span>0538-31-3308</span></a><small>受付9〜18時（水曜定休）</small></div></div><div class="karte-apply-person"><img src="/assets/photos/oishi-sign-portrait.jpg" alt="担当宅建士 大石浩之。看板とそろえたスーツ姿の上半身写真" width="308" height="208"><p>担当 大石浩之<br><a href="/#person-title">普段の姿と担当者紹介 →</a></p></div></div></section>
 <div class="wrap application-terms-wrap">  <section class="application-terms" id="contact-flow" aria-labelledby="contact-flow-title">
     <h3 id="contact-flow-title">料金とお渡しまで</h3>
-    <p data-karte-policy="pricing"><strong>実家カルテに関する当社のサービスは、基本全額無料です。当社から請求するのは仲介手数料のみです。</strong></p>
+    <p>カルテの作成・相談は無料です。売却を決めていなくてもご利用いただけます。</p>
     <p><strong>初回連絡は原則2営業日以内。</strong></p>
     <p><b>PDF：</b>必要な情報と送付先が<strong>そろった日の翌々日まで</strong>に、メール・LINEで送ります。土日も数えます。</p>
     <details class="operation-details"><summary>料金の詳細・日数の数え方</summary>
+    <p data-karte-policy="pricing"><strong>実家カルテに関する当社のサービスは、基本全額無料です。当社から請求するのは仲介手数料のみです。</strong></p>
       <p data-karte-policy="freeServices">相談、カルテ作成、価格の目安の整理、必要な資料の取得、現地確認・訪問査定・役所確認、カルテの質問・修正・再発行・家族への同送に、当社の料金はかかりません。必要な資料の取得実費も当社が負担します。</p><p data-karte-policy="externalCosts">税金や、外部事業者・専門家へ依頼する登記・測量・解体等の業務費用は、お客様が各支払先へ直接支払います。業務内容と見積もりを事前に確認してから依頼します。</p><p data-karte-policy="noSaleCondition">無料利用の条件として、仲介契約や売却をお願いすることはありません。</p><p><a href="/faq/#cost" target="_blank" rel="noopener">詳しい費用</a></p>
       <p>初回連絡は受付日の翌営業日から数え、水曜・臨時休業日は除きます。PDFは必要な情報と送付先を確認してから作成し、そろった日の翌日を1日目と数えます。</p>
       <div class="delivery-example"><p><strong>PDF送付日の例</strong>：金曜に必要な情報と送付先がそろった場合</p><ol><li><b>金曜</b><span>確認がそろう日</span><small>この日は数えません</small></li><li><b>土曜</b><span>1日目</span></li><li><b>日曜まで</b><span>PDFを送付</span><small>2日目・土日も数える</small></li></ol></div>
@@ -412,6 +428,10 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
     <p id="moriIntakeNext"></p>
   </section>
   <p class="form-intro">市町村・町名・番地（地番）と連絡先が必要です。申込みだけで売却依頼にはなりません。</p>
+<div class="kPanel"><h3 class="kStep" tabindex="-1"><b>1 / 3</b>どんな状況ですか？</h3>
+    <fieldset class="f pick-group" id="situationPicks"><legend>現在の状況（複数チェックできます） <span class="optional-label">任意</span></legend><label><input type="checkbox" name="situationPick" value="care"> 親が施設へ入居・転居した</label><label><input type="checkbox" name="situationPick" value="inheritance"> 相続した・相続を控えている</label><label><input type="checkbox" name="situationPick" value="vacant"> 空き家を管理している</label><label><input type="checkbox" name="situationPick" value="undecided"> 売るか残すか決まっていない</label></fieldset><div class="f" hidden><label for="formSituation">現在の状況</label><select id="formSituation" onchange="setFormSituation(this.value)"><option value="">選択しない</option><option value="care">親が施設へ入居・転居した</option><option value="inheritance">相続した・相続を控えている</option><option value="vacant">空き家を管理している</option><option value="undecided">売るか残すか決まっていない</option></select></div>
+<button class="kNext" type="button" hidden>物件の住所へ（選択なしでも可）</button></div>
+<div class="kPanel"><h3 class="kStep" tabindex="-1"><b>2 / 3</b>調べたい家の住所</h3><p>普段の住所を番地まで入力できます。地番は当社で調べます。</p>
 
   <div class="f" id="cityChoice">
     <label for="city">物件の市町村 <span class="req">必須</span></label>
@@ -422,6 +442,8 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
   <div class="f"><label for="addressDetail">番地・地番 <span class="req">必須</span></label><input type="text" id="addressDetail" required aria-describedby="addressDetailHelp addressDetailError" autocomplete="street-address" placeholder="例：5789番地1 または 1丁目2番3号"><input type="hidden" id="addr" value=""><p class="form-note" id="addressDetailHelp">物件を特定して調査するため、番地・地番まで必要です。<br><strong>ふだんの住所の番地（例：1丁目2番3号）でも受け付けます。</strong>地番は当社で調べます。<br><strong>番地・地番が分からない方へ</strong><br><a href="/assets/property-tax-statement-example.html" target="_blank" rel="noopener" style="display:block;max-width:560px;margin:10px 0 14px;color:#125b78"><picture><source media="(max-width: 600px)" srcset="/assets/property-tax-statement-example-mobile.svg" width="480" height="640"><img src="/assets/property-tax-statement-example.svg" alt="課税明細書の架空の見本。土地の所在（所在地）と地番を太枠と矢印で示し、ここが所在地・地番ですと表示。例の地番123番4は枝番4まで入力します。" width="720" height="600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:10px"></picture><span style="display:block;margin-top:5px;padding:8px 0;font-size:16px;line-height:1.5;text-decoration:underline;font-weight:700">見本図を大きく見る（別タブ）</span></a>① 納税通知書に同封・添付された「固定資産税の課税明細書」を開きます。<br>② 「土地」の一覧で、相談する物件の<strong>「所在（所在地）」「地番」</strong>を確認します。欄名は自治体によって異なります。<br>③ 地番が「123番4」なら、枝番の「4」まで入力してください。<br>※ 通知書の宛先住所や「家屋番号」と取り違えないようご注意ください。書類が手元にない・読み取れない場合は、物件がある市町の固定資産税担当窓口へ確認方法をご相談ください。</p><p class="field-error" id="addressDetailError" role="alert"></p></div>
 
   <p id="specialContext" class="apply-lead" hidden></p>
+<button type="button" class="kNext" hidden>連絡方法を選ぶ →</button></div>
+<div class="kPanel"><h3 class="kStep" tabindex="-1"><b>3 / 3</b>連絡方法と申込み</h3>
   <div class="contact-choice route-email" id="addressContact" tabindex="-1">
     <p class="contact-heading">初回の連絡方法 <span class="req">必須</span></p>
     <div class="delivery-options" role="radiogroup" aria-label="初回の連絡方法"><label><input type="radio" name="contactMethod" value="email" checked onchange="setContactMethod('email')">メール</label><label><input type="radio" name="contactMethod" value="phone" onchange="setContactMethod('phone')">電話</label></div>
@@ -432,7 +454,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
   <p id="applySituationSummary" class="form-context" aria-live="polite" hidden>状況は未選択です。そのまま依頼できます。</p>
   <details class="form-optional" id="optionalInfo"><summary>相談内容などを添える <span class="optional-label">任意</span></summary><div class="optional-fields">
 
-    <fieldset class="f pick-group" id="situationPicks"><legend>現在の状況（複数チェックできます） <span class="optional-label">任意</span></legend><label><input type="checkbox" name="situationPick" value="care"> 親が施設へ入居・転居した</label><label><input type="checkbox" name="situationPick" value="inheritance"> 相続した・相続を控えている</label><label><input type="checkbox" name="situationPick" value="vacant"> 空き家を管理している</label><label><input type="checkbox" name="situationPick" value="undecided"> 売るか残すか決まっていない</label></fieldset><div class="f" hidden><label for="formSituation">現在の状況</label><select id="formSituation" onchange="setFormSituation(this.value)"><option value="">選択しない</option><option value="care">親が施設へ入居・転居した</option><option value="inheritance">相続した・相続を控えている</option><option value="vacant">空き家を管理している</option><option value="undecided">売るか残すか決まっていない</option></select></div>
+
     <fieldset class="f prop-choice" id="propChoice"><legend>調べたい家 <span class="optional-label">任意</span></legend><label><input type="radio" name="property" value="jikka" checked><span>実家・親の家</span></label><label><input type="radio" name="property" value="jitaku"><span>今お住まいのご自宅</span></label></fieldset>
     <div class="f"><label for="applicantName">お名前 <span class="optional-label">任意</span></label><input type="text" id="applicantName" autocomplete="name" maxlength="80"></div>
     <div class="f"><label for="consultationMessage">相談メモ <span class="optional-label">任意・500文字まで</span></label><textarea id="consultationMessage" maxlength="500" rows="3" placeholder="家族で迷っていることなど。空欄でも依頼できます。"></textarea></div><fieldset class="f pick-group" id="concernPicks"><legend>相談したいこと（複数チェックできます） <span class="optional-label">任意</span></legend><label><input type="checkbox" name="concernPick" value="belongings"> 荷物が残っている</label><label><input type="checkbox" name="concernPick" value="demolition"> 解体するか迷っている</label><label><input type="checkbox" name="concernPick" value="distant"> 遠方で管理が難しい</label><label><input type="checkbox" name="concernPick" value="care"> 親の施設入居後の家</label><label><input type="checkbox" name="concernPick" value="garden"> 庭木・残置物が気になる</label><label><input type="checkbox" name="concernPick" value="undecided"> まだ決まっていない</label></fieldset><div class="f" hidden><label for="specialConcern">相談したいこと</label><select id="specialConcern"><option value="">選択しない</option><option value="belongings">荷物が残っている</option><option value="demolition">解体するか迷っている</option><option value="distant">遠方で管理が難しい</option><option value="care">親の施設入居後の家</option><option value="garden">庭木・残置物が気になる</option><option value="undecided">まだ決まっていない</option></select></div><div class="f"><label for="specialRelation">家との関係 <span class="optional-label">任意</span></label><select id="specialRelation"><option value="">選択しない</option><option>所有者本人</option><option>所有者の家族</option><option>相続人</option><option>その他・分からない</option></select></div><div class="f"><label for="specialTiming">希望時期 <span class="optional-label">任意</span></label><select id="specialTiming"><option value="">選択しない</option><option>なるべく早く相談したい</option><option>3か月以内を目安に考えたい</option><option>半年以内を目安に考えたい</option><option>まだ決まっていない</option></select></div>
@@ -458,7 +480,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
   <div class="form-honeypot" aria-hidden="true"><label for="company">会社名（入力不要）</label><input type="text" id="company" name="company" tabindex="-1" autocomplete="off"></div>
   <label class="privacy-check route-privacy"><input type="checkbox" id="privacy" required checked aria-describedby="privacyError"><span><span class="privacy-main"><a href="/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意します</span><span class="privacy-note">住所・連絡先は受付・調査・お渡し・ご相談対応に利用します。詳しくは方針をご確認ください。</span></span></label><p class="field-error" id="privacyError" role="alert"></p>
   <p id="applyMsg" role="status" style="display:none"></p>
-  <div class="apply-actions"><button class="btn btn-sun" type="submit" id="applyBtn">この内容で実家カルテを依頼する</button></div>
+  <div class="apply-actions"><button class="btn btn-sun" type="submit" id="applyBtn">この内容で実家カルテを依頼する</button></div></div>
 </form><div class="apply-shared-line"><p>入力が難しい方は、お電話でも受け付けます。</p><a class="home-text-link" href="tel:0538-31-3308" onclick="trackEvent('tel_click',{location:'apply_shared'})">電話 0538-31-3308</a><small>受付9〜18時（水曜定休）</small></div></div></section>
 <section class="karte-help-links"><div class="wrap"><h2>申込み前に確認したい方へ</h2><nav aria-label="サービスの詳しい情報"><a href="/karte/sample/">カルテ見本</a><a href="/faq/">費用・連絡のFAQ</a><a href="/areas/">対応地域</a><a href="/results/">実例と運営情報</a><a href="/karte/about/property/details/additional-investigation/">追加調査の考え方</a></nav></div></section><section aria-label="LINEで不動産相談" style="max-width:820px;margin:32px auto;padding:24px;background:#effaf3;border:1px solid #b5d9c2;border-radius:12px;color:#193d2a;box-sizing:border-box"><h2 style="font-size:22px;line-height:1.5">実家・空き家・土地のことで迷っていませんか？</h2><p>売るか決めていない段階からご相談いただけます。富士ヶ丘サービス不動産事業部の大石浩之が内容を確認して返信します。</p><p><a href="https://lin.ee/ZL9hXHf" data-track-click="line-consult" style="display:inline-block;background:#087c38;color:white;padding:14px 20px;border-radius:8px;text-decoration:none;font-weight:bold">実家・空き家についてLINEで相談</a></p><p>個別の物件相談は、物件の市町村・町名・番地（地番）と返信先をお知らせください。このトークで返信を希望する場合は「このLINE」と記入できます。相談したいこともお書き添えください。</p></section><section class="section section-soft"><div class="wrap"><h2>査定額と、貸す場合の手残りを比べる</h2><p>査定書を手元に、売却・賃貸・保有を家族で比べられます。</p><p><a class="text-link" href="https://syakuya.net/guide/sell-or-rent/">3つの選択肢と家族用比較シート →</a></p></div></section>
 </main>
@@ -658,6 +680,7 @@ function updateTaxNoticeSelection() {
 
 async function submitUnifiedKarte(event) {
   event.preventDefault();
+  if (window.kStepMove && window.kStepMove()) return;
   if (document.getElementById('applyBtn').disabled) { return; }
   var city = document.getElementById('city').value.trim();
   var town = document.getElementById('town').value.trim();
@@ -679,6 +702,7 @@ async function submitUnifiedKarte(event) {
   clearFieldError('privacyError', ['privacy']);
   msg.style.display = 'none';
 
+  if (window.kShow && (!city || !town || !window.karteAddress.detailValid(addressDetail) || !window.karteAddress.addressValid(addr))) window.kShow(1);
   if (!city) {
     trackEvent('application_error', { reason: 'missing', situation: selectedSituation || 'not_selected' });
     setFieldError('cityError', '物件のある市町村をお選びください。', ['city']);
@@ -825,7 +849,40 @@ document.addEventListener('click', function (event) { var el = event.target.clos
   }, { threshold: 0.5 });
   io.observe(form);
 })();
-
+(function(){
+ var f=document.getElementById('unifiedApply'); if(!f || !f.querySelectorAll || !document.createElement)return; var panels=f.querySelectorAll('.kPanel'), current=0;
+ if(panels.length!==3)return;
+ function show(n,focus){
+ current=n;
+ panels.forEach(function(p,i){p.hidden=i!==n;});
+ if(focus!==false){var h=panels[n].querySelector('h3');h.focus();h.scrollIntoView({block:'start'});}
+ if(n===1)trackEvent('karte_address_step');
+ if(n===2)trackEvent('karte_contact_step');
+ }
+ window.kShow=show;
+ window.kStepMove=function(){
+ if(current===2){trackEvent('karte_submit_attempt');return false;}
+ if(current===1){
+ var city=document.getElementById('city').value,town=document.getElementById('town').value.trim(),detail=document.getElementById('addressDetail').value.trim();
+ if(!city||!isSupportedCity(city)||!town||!window.karteAddress.detailValid(detail)||!window.karteAddress.addressValid([city,town,detail].join(' '))){
+ trackEvent('karte_address_invalid');return false;
+ }
+ }
+ show(current+1);return true;
+ };
+ panels.forEach(function(p,i){
+ var next=p.querySelector('.kNext');
+ if(next){next.hidden=false;next.onclick=function(){submitUnifiedKarte({preventDefault:function(){}});};}
+ if(i){var back=document.createElement('button');back.type='button';back.className='kBack';back.textContent=i===1?'← 状況に戻る':'← 住所に戻る';back.onclick=function(){show(i-1);};p.prepend(back);}
+ });
+ show(0,false);
+ var title=panels[0].querySelector('h3');
+ if('IntersectionObserver' in window){
+ var observer=new IntersectionObserver(function(entries){if(entries.some(function(e){return e.isIntersecting && e.intersectionRatio >= 0.5;})){trackKarteStage('form_view');observer.disconnect();}},{threshold:0.5});
+ observer.observe(title);
+ }
+ 
+})();
 (function () {
   if (typeof window.fgaOpenHours === 'undefined') {
     var jst = new Date(Date.now() + (new Date().getTimezoneOffset() * 60000) + 9 * 3600000);
