@@ -1,0 +1,12 @@
+/* 地域ページから ATAWI 地価 の同じ市町へ */
+.chika-band{display:grid;grid-template-columns:1fr 1.1fr;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.chika-band figure{margin:0;position:relative;min-height:280px}
+.chika-band figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chika-band figcaption{position:absolute;left:0;right:0;bottom:0;padding:6px 12px;background:rgba(11,60,93,.82);color:#fff;font-size:12px;line-height:1.5}
+.chika-band figcaption a{color:#fff}
+.chika-band__body{padding:28px}
+.chika-band__body h2{margin:4px 0 8px}
+.chika-band__body .btn{margin:14px 0}
+.chika-band ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0;padding:0}
+.chika-band li a{display:inline-block;padding:8px 14px;background:var(--sky);color:var(--blue-dd);border-radius:999px;font-weight:700;font-size:15px;text-decoration:none}
+@media(max-width:720px){.chika-band{grid-template-columns:1fr}.chika-band figure{min-height:200px}.chika-band__body{padding:20px}}
