@@ -1346,6 +1346,53 @@
         "sub": "磐田市豊岡・耐風改修23％と上限55万2千円"
       },
       "published_slug": "20261217-iwata-toyooka-kawara-taifu"
+    },
+    {
+      "id": "morimachi-mikura-jokaso-tenkan",
+      "status": "published",
+      "district": "三倉",
+      "title_hint": "単独浄化槽の付け替えは上乗せ8万2千円──人槽別41万4千円と予算30基の枠",
+      "angle": "森町三倉の単独処理浄化槽実家を住み続けるか売るかの選択。付け替え上乗せ8万2千円、人槽別金額、令和8年度予算30基の枠。",
+      "check_words": [
+        "三倉",
+        "浄化槽",
+        "付け替え",
+        "41万4千円"
+      ],
+      "sources": [
+        "森町一般廃棄物処理基本計画",
+        "令和8年3月森町議会会議録",
+        "令和8年度当初予算概要"
+      ],
+      "cover": {
+        "line1": "付け替えは、",
+        "line2": "上乗せがある。",
+        "sub": "森町三倉・5人槽41万4千円と予算30基"
+      },
+      "published_slug": "20261218-morimachi-mikura-jokaso-tenkan"
+    },
+    {
+      "id": "fukuroi-aino-taiyo-chikudenchi",
+      "status": "published",
+      "district": "愛野",
+      "title_hint": "太陽光と蓄電池は合わせて最大20万円──4キロワットで上限、申請は設置の後",
+      "angle": "袋井市愛野の既存住宅へ太陽光と蓄電池を後付けするか売るかの選択。合わせて最大20万円、4キロワットで上限、設置後申請。",
+      "check_words": [
+        "愛野",
+        "太陽光",
+        "蓄電池",
+        "20万円"
+      ],
+      "sources": [
+        "袋井市ゼロカーボンシティふくろい推進事業補助金",
+        "袋井市環境報告書令和7年度版"
+      ],
+      "cover": {
+        "line1": "合わせて、",
+        "line2": "最大20万円。",
+        "sub": "袋井市愛野・太陽光と蓄電池の後付け"
+      },
+      "published_slug": "20261218-fukuroi-aino-taiyo-chikudenchi"
     }
   ]
 }
