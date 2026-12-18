@@ -16,12 +16,22 @@ function detailValid(value) {
 }
 
 function addressValid(value) {
-  const text = normalize(value).replace(/^〒?\d{3}-?\d{4}\s*/, '').replace(/^静岡県\s*/, '');
+  let text = normalize(value).replace(/^〒?\d{3}-?\d{4}\s*/, '').replace(/^静岡県\s*/, '');
   if (!text || text.length > 400 || /不明|未定|わから|分から|わかりません|分かりません|[○●?？]/.test(text)) return false;
+  // NFKC maps other whitespace (e.g. NBSP) to a space as well. Only
+  // extend the existing format for ASCII and full-width spaces.
+  const plainSpaces = !/[^\S \u3000]/.test(value);
+  if (plainSpaces) text = text.replace(/^浜松市 +(?=中央区|浜名区|天竜区)/, '浜松市');
   // Strip the municipality before looking for a town followed by a lot number.
   const match = /^(?:浜松市(?:中央区|浜名区|天竜区)?|周智郡森町|[^\s]+?[市町村])\s*(.+)$/.exec(text);
   if (!match) return false;
-  const rest = match[1];
+  // Keep the submitted address intact. Only join a town with its 字/大字
+  // subdivision for validation. Never collapse spaces inside the lot.
+  let rest = match[1];
+  if (/^浜松市(?:中央区|浜名区|天竜区)/.test(text) && /^[〇零一二三四五六七八九十百千万]+(?:丁目|番)/.test(rest)) return false;
+  if (plainSpaces && /^(?:磐田市|袋井市|(?:周智郡)?森町|掛川市|菊川市|御前崎市|湖西市|浜松市)/.test(text)) {
+    rest = rest.replace(/^([\p{Script=Han}ぁ-んァ-ヶ々]+) +(?=大?字[\p{Script=Han}ぁ-んァ-ヶ々])/u, '$1');
+  }
   const parts = /^([^0-9\s]+?)\s*((?:[甲乙丙丁])?[0-9].*|[〇零一二三四五六七八九十百千万]+(?:丁目|番).*|無番地|番外地)$/.exec(rest);
   return !!parts && detailValid(parts[2]);
 }
