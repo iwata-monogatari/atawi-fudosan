@@ -84,7 +84,8 @@ test('every property application form exposes a required address outside optiona
   for (const file of routes) {
     const html=fs.readFileSync(path.join(root,file),'utf8');
     assert.ok(html.includes(propertyAddressHelp), `${file}: shared document guidance is missing`);
-    assert.match(html,/src="\/assets\/property-address.js\?v=20261101"/,file);
+    const addressVersion = file === 'karte/index.html' ? '20261218' : '20261101';
+    assert.ok(html.includes('src="/assets/property-address.js?v='+addressVersion+'"'),file);
     const field=html.match(/<input[^>]+id="(?:addressDetail|lpAddressDetail|addr)"[^>]*>/g).find(s=>!s.includes('type="hidden"'));
     assert.match(field,/\brequired\b/,file);
     if (html.includes('id="addressDetail"')) assert.ok(html.indexOf('id="addressDetail"')<html.indexOf('id="optionalInfo"'),file);
