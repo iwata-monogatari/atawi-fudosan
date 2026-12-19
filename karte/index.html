@@ -373,6 +373,10 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
   #unifiedApply #applyHeading{font-size:20px;line-height:1.45}
   #unifiedApply .kNext{width:100%;padding:13px 8px}
   #karteStart{padding:14px 8px}
+  form#unifiedApply .kStep{scroll-margin-top:72px}
+  #unifiedApply .kStep + p{line-height:1.5}
+  #unifiedApply .kAddressGuide summary{line-height:1.5;padding:10px 0}
+  #unifiedApply .kPanel .kNext{margin-top:4px}
 }
 #kSample{display:flex;gap:14px;align-items:center;padding:12px;background:#f4f8f6;color:#124939;border-radius:12px;margin:14px 0;text-decoration:none}
 #kSample img{width:94px;height:auto;box-shadow:0 2px 7px #1223}
@@ -439,7 +443,7 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
 <div class="kPanel"><h3 class="kStep" tabindex="-1"><b>1 / 3</b>どんな状況ですか？</h3>
     <fieldset class="f pick-group" id="situationPicks"><legend>複数選択できます <span class="optional-label">任意</span></legend><label><input type="checkbox" name="situationPick" value="care"> 親が施設へ入居・転居した</label><label><input type="checkbox" name="situationPick" value="inheritance"> 相続した・相続を控えている</label><label><input type="checkbox" name="situationPick" value="vacant"> 空き家を管理している</label><label><input type="checkbox" name="situationPick" value="undecided"> 売るか残すか決まっていない</label></fieldset><div class="f" hidden><label for="formSituation">現在の状況</label><select id="formSituation" onchange="setFormSituation(this.value)"><option value="">選択しない</option><option value="care">親が施設へ入居・転居した</option><option value="inheritance">相続した・相続を控えている</option><option value="vacant">空き家を管理している</option><option value="undecided">売るか残すか決まっていない</option></select></div>
 <button class="kNext" type="button" hidden>住所へ進む（選択なし可）</button></div>
-<div class="kPanel"><h3 class="kStep" tabindex="-1"><b>2 / 3</b>調べたい家の住所</h3><p>普段の住所を番地まで入力してください。地番は当社で調べます。</p>
+<div class="kPanel"><h3 class="kStep" tabindex="-1"><b>2 / 3</b>調べたい家の住所</h3><p>普段の住所を番地まで。地番は当社で調べます。</p>
 
   <div class="f" id="cityChoice">
     <label for="city">物件の市町村 <span class="req">必須</span></label>
@@ -877,7 +881,7 @@ document.addEventListener('click', function (event) { var el = event.target.clos
  var help=document.getElementById('addressDetailHelp');
  if(help && help.parentNode && help.parentNode.insertBefore){
    var guide=document.createElement('details'), label=document.createElement('summary');
-   label.textContent='番地の調べ方と課税明細書の見本';
+   label.textContent='番地の調べ方・明細書見本';
    guide.className='kAddressGuide';
    guide.appendChild(label);
    help.parentNode.insertBefore(guide,help);
