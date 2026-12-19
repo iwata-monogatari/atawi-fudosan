@@ -33,7 +33,12 @@ for(const [file,name] of [['index.html','selectSituation'],['karte/index.html','
  test('fee-first reading leads forward to the application without skipping blank inputs: '+file,()=>{
   const html=read(file),terms=html.indexOf('id="contact-flow"'),apply=html.indexOf('id="apply"'),city=html.indexOf('id="city"'),submit=html.indexOf('id="applyBtn"');
   assert.ok(terms<apply&&apply<city&&city<submit);
-  assert.match(html.slice(terms,apply),/href="#apply">申込みへ進む/);
+  if (file==='karte/index.html') {
+   assert.match(html.slice(terms,apply),/href="#unifiedApply" data-stage="cta_click">申込みへ進む/);
+   assert.match(html.slice(apply,city),/<form [^>]*id="unifiedApply"/);
+  } else {
+   assert.match(html.slice(terms,apply),/href="#apply">申込みへ進む/);
+  }
   assert.match(html.slice(apply,city),/href="\/karte\/line\/"/);
  });
 }
