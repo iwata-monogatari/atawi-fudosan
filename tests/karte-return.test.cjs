@@ -32,6 +32,8 @@ test('The actual compact footer keeps query and form state on Karte and deep-lin
   assert.equal(getEntry(await render(here)), '#unifiedApply');
   assert.equal(new URL(getEntry(await render(here)), here).href, here+'#unifiedApply');
   assert.equal(getEntry(await render('https://example.test/karte/sample/')), '/karte/#unifiedApply');
-  assert.equal(await render('https://example.test/faq/'),original);
+  for (const route of ['/', '/faq/', '/privacy/', '/karte/line/', '/results/']) {
+    assert.equal(await render('https://example.test'+route),original,route);
+  }
   assert.equal(await fetchFooter({request:{url:here},env:{ASSETS:{fetch:async()=>({ok:false})}}}),null);
 });
