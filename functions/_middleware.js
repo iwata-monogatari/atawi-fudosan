@@ -7,7 +7,14 @@ async function fetchFooter(context) {
   );
 
   if (!response.ok) return null;
-  return response.text();
+  const footer = await response.text();
+  // Keep a partially completed form (and the current query) in the same document.
+  // Other services keep their own entry points.
+  if (path === "/karte/" || path === "/karte/sample/") {
+    const entry = path === "/karte/" ? '#unifiedApply' : '/karte/#unifiedApply';
+    return footer.replace('href="/karte/"', 'href="' + entry + '" data-stage="cta_click"');
+  }
+  return footer;
 }
 
 function isReadRequest(request) {
