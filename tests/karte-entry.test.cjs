@@ -49,3 +49,44 @@ test('Karte step changes exclude same-panel validation and hidden autofill', () 
   ctx.captureKarteContact();
   assert.deepEqual(events.slice(-3),['karte_contact_step','start','contact_input']);
 });
+
+test('Ward alone focuses town, corrected town keeps the lot, incomplete lots still focus the lot', async () => {
+  const fields = {};
+  let focused, requests = 0;
+  function field(id) {
+    return fields[id] ||= {value:'', style:{}, classList:{add(){},remove(){}},
+      focus(){focused=id;}, setAttribute(){}, removeAttribute(){}};
+  }
+  const ctx = vm.createContext({
+    window:{}, document:{getElementById:field,querySelector:()=>({value:'email'})},
+    trackEvent(){}, isSupportedCity:()=>true,
+    fetch(){requests++;throw new Error('No network expected');}
+  });
+  vm.runInContext(fs.readFileSync(path.join(__dirname,'../assets/property-address.js'),'utf8'),ctx);
+  for (const start of ['function setFieldError(', 'function clearFieldError(', 'async function submitUnifiedKarte(']) {
+    const index = html.indexOf(start);
+    assert.ok(index>=0);
+    vm.runInContext(html.slice(index,html.indexOf('\n}',index)+2),ctx);
+  }
+  field('city').value='浜松市';
+  field('addressDetail').value='1丁目2番3号';
+  for (const ward of ['中央区','浜名区','天竜区']) {
+    field('town').value=ward;
+    focused='';
+    await ctx.submitUnifiedKarte({preventDefault(){}});
+    assert.equal(focused,'town');
+    assert.match(field('addrError').textContent,/区名に続けて町名/);
+    assert.equal(field('addressDetailError').textContent,'');
+    assert.equal(field('addressDetail').value,'1丁目2番3号');
+  }
+  field('town').value='中央区　住吉';
+  for(const lot of ['', '1丁目', '1丁目2番の']) {
+    field('addressDetail').value=lot;
+    focused='';
+    await ctx.submitUnifiedKarte({preventDefault(){}});
+    assert.equal(focused,'addressDetail');
+    assert.equal(field('addrError').textContent,'');
+    assert.match(field('addressDetailError').textContent,/番地・地番/);
+  }
+  assert.equal(requests,0);
+});
