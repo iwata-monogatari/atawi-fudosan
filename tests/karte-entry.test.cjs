@@ -90,3 +90,19 @@ test('Ward alone focuses town, corrected town keeps the lot, incomplete lots sti
   }
   assert.equal(requests,0);
 });
+
+test('Karte final step shows the same fees and timing in place without leaving the form', () => {
+  const form = html.split('id="unifiedApply"')[1].split('</form>')[0];
+  const panel = form.split('class="kPanel"')[3];
+  const terms = panel.match(/<details [^>]*id="karteFinalTerms">([\s\S]*?)<\/details>/)[1];
+  assert.ok(panel.indexOf('id="karteFinalTerms"') > panel.indexOf('id="addressContact"'));
+  assert.ok(panel.indexOf('id="karteFinalTerms"') < panel.indexOf('id="applyBtn"'));
+  assert.match(terms, /<summary>料金・受取り時期を確認する<\/summary>/);
+  const intro = html.split('id="contact-flow-title">')[1].split('</h3>')[1].split('<details')[0].trim();
+  assert.match(intro, /作成・相談は無料/);
+  assert.match(intro, /2営業日以内/);
+  assert.match(intro, /そろった日の翌々日まで/);
+  assert.ok(terms.includes(intro));
+  assert.match(terms, /href="\/faq\/#cost" target="_blank" rel="noopener"/);
+  assert.doesNotMatch(terms, /<(input|button|form)\b|href="#contact-flow"/);
+});
