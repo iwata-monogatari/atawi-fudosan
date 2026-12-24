@@ -1580,6 +1580,52 @@
         "sub": "森町天宮・転入前の相談が境目"
       },
       "published_slug": "20261223-morimachi-amenomiya-iju-ouenkin"
+    },
+    {
+      "id": "iwata-nishikaizuka-iju-shugyo-shienkin",
+      "status": "published",
+      "district": "西貝塚",
+      "title_hint": "東京から西貝塚の実家へ戻る支援金は最大400万円──申請は1月15日まで22日【磐田市西貝塚】",
+      "angle": "磐田市西貝塚の実家へ東京圏から戻る世帯。移住・就業支援金は単身60万円、世帯100万円に18歳未満1人100万円加算で上限400万円、申請は移住後1年以内で受付は2027年1月15日まで22日。",
+      "check_words": [
+        "西貝塚",
+        "移住・就業支援金",
+        "400万円",
+        "家業"
+      ],
+      "sources": [
+        "磐田市移住就業支援金制度",
+        "奈良文化財研究所・全国文化財総覧・西貝塚"
+      ],
+      "cover": {
+        "line1": "実家へ戻る支援金は、",
+        "line2": "最大400万円。",
+        "sub": "磐田市西貝塚・申請は1月15日まで22日"
+      },
+      "published_slug": "20261224-iwata-nishikaizuka-iju-shugyo-shienkin"
+    },
+    {
+      "id": "morimachi-iida-chiikizai-akiya",
+      "status": "published",
+      "district": "飯田",
+      "title_hint": "空き家の改築に地域材の補助上限10万円──着手7日前までの申請が境目【森町飯田】",
+      "angle": "森町飯田の空き家を改築する家族。地域材の購入費に上限10万円、森町の建築業者と町内の製材所・材木店と5市町の森林の木材という3条件、申請は工事着手の7日前まで。",
+      "check_words": [
+        "飯田",
+        "地域材",
+        "10万円",
+        "7日前"
+      ],
+      "sources": [
+        "広報もりまち令和8年4月1日号",
+        "森町都市計画マスタープラン"
+      ],
+      "cover": {
+        "line1": "地域材の補助は、",
+        "line2": "上限10万円。",
+        "sub": "森町飯田・申請は着手7日前まで"
+      },
+      "published_slug": "20261224-morimachi-iida-chiikizai-akiya"
     }
   ]
 }
