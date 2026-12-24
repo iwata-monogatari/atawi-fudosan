@@ -106,3 +106,25 @@ test('Karte final step shows the same fees and timing in place without leaving t
   assert.match(terms, /href="\/faq\/#cost" target="_blank" rel="noopener"/);
   assert.doesNotMatch(terms, /<(input|button|form)\b|href="#contact-flow"/);
 });
+
+test('Karte marks only the active contact field as required and keeps both routes available', () => {
+  const panel = html.split('id="unifiedApply"')[1].split('</form>')[0].split('class="kPanel"')[3];
+  assert.match(panel, /<h3[^>]*><b>3 \/ 3<\/b>初回の連絡方法<\/h3>/);
+  assert.match(panel, /どちらか一方.*PDFの受取先は受付後に確認します/);
+  assert.match(panel, /for="mail" id="mailLabel">メールアドレス <span class="req">必須/);
+  assert.match(panel, /for="tel" id="telLabel" hidden>電話番号 <span class="req">必須/);
+  assert.match(panel, /id="mail" required/);
+  assert.match(panel, /id="tel"[^>]* hidden>/);
+  const fields = { mail: {}, mailLabel: {}, tel: {}, telLabel: {} };
+  const context = { document: { getElementById: id => fields[id] }, clearFieldError(){}, captureKarteContact(){} };
+  vm.runInNewContext(html.match(/function setContactMethod\(method\) \{[\s\S]*?\n\}/)[0], context);
+  for (const method of ['phone','email']) {
+    context.setContactMethod(method);
+    for (const field of ['mail','tel']) {
+      const active = field === (method === 'phone' ? 'tel' : 'mail');
+      assert.equal(fields[field].required, active);
+      assert.equal(fields[field].hidden, !active);
+      assert.equal(fields[field+'Label'].hidden, !active);
+    }
+  }
+});
