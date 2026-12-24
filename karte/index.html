@@ -377,6 +377,13 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
   #unifiedApply .kStep + p{line-height:1.5}
   #unifiedApply .kAddressGuide summary{line-height:1.5;padding:10px 0}
   #unifiedApply .kPanel .kNext{margin-top:4px}
+  #unifiedApply #addressContact{padding:8px 10px!important}
+  #addressContact .route-contact-fields{gap:4px}
+  #addressContact .route-contact-fields>label{margin:0;line-height:1.5}
+  #addressContact .form-note{margin:6px 0 0;line-height:1.5}
+  #unifiedApply #optionalInfo>summary{padding:9px 10px;min-height:44px}
+  #unifiedApply .privacy-note{line-height:1.55}
+  #unifiedApply #applyBtn{padding:13px 4px;min-height:48px;letter-spacing:normal;text-wrap:balance}
 }
 #kSample{display:flex;gap:14px;align-items:center;padding:12px;background:#f4f8f6;color:#124939;border-radius:12px;margin:14px 0;text-decoration:none}
 #kSample img{width:94px;height:auto;box-shadow:0 2px 7px #1223}
@@ -455,12 +462,11 @@ footer a{color:#b4cddd;text-decoration:none}footer a:hover{color:#fff}
 
   <p id="specialContext" class="apply-lead" hidden></p>
 <button type="button" class="kNext" hidden>連絡方法を選ぶ →</button></div>
-<div class="kPanel"><h3 class="kStep" tabindex="-1"><b>3 / 3</b>連絡方法と申込み</h3>
+<div class="kPanel"><h3 class="kStep" tabindex="-1"><b>3 / 3</b>初回の連絡方法</h3>
   <div class="contact-choice route-email" id="addressContact" tabindex="-1">
-    <p class="contact-heading">初回の連絡方法 <span class="req">必須</span></p>
     <div class="delivery-options" role="radiogroup" aria-label="初回の連絡方法"><label><input type="radio" name="contactMethod" value="email" checked onchange="setContactMethod('email')">メール</label><label><input type="radio" name="contactMethod" value="phone" onchange="setContactMethod('phone')">電話</label></div>
-    <div class="route-contact-fields"><label for="mail" id="mailLabel">メールアドレス</label><input type="email" id="mail" required autocomplete="email" inputmode="email" placeholder="メールアドレス" aria-describedby="addressContactError"><label for="tel" id="telLabel" hidden>電話番号</label><input type="tel" id="tel" autocomplete="tel" inputmode="tel" placeholder="電話番号" aria-describedby="addressContactError" hidden></div>
-    <p class="form-note">ここでは最初の連絡方法を選びます。PDFの受取先は受付後に確認します。</p><p class="field-error" id="addressContactError" role="alert"></p>
+    <div class="route-contact-fields"><label for="mail" id="mailLabel">メールアドレス <span class="req">必須</span></label><input type="email" id="mail" required autocomplete="email" inputmode="email" placeholder="メールアドレス" aria-describedby="addressContactError"><label for="tel" id="telLabel" hidden>電話番号 <span class="req">必須</span></label><input type="tel" id="tel" autocomplete="tel" inputmode="tel" placeholder="電話番号" aria-describedby="addressContactError" hidden></div>
+    <p class="form-note">連絡先はどちらか一方で十分です。PDFの受取先は受付後に確認します。</p><p class="field-error" id="addressContactError" role="alert"></p>
   </div>
   <p id="areaTopicContext" class="form-context" hidden>地域ページで選んだ相談：<strong id="areaTopicLabel"></strong> <button type="button" onclick="clearAreaTopic()">選択を外す</button></p>
   <p id="applySituationSummary" class="form-context" aria-live="polite" hidden>状況は未選択です。そのまま依頼できます。</p>
