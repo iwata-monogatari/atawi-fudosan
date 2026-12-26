@@ -128,3 +128,28 @@ test('Karte marks only the active contact field as required and keeps both route
     }
   }
 });
+
+test('Application links in featured guides, vacant-home articles and cases open step one', () => {
+  assert.match(html, /<form [^>]*id="unifiedApply"/);
+  const pages = [
+    "blog/20260719-oyanoie-shorui-meigi/index.html",
+    "blog/20260720-souzoku-touki-kigen-iwata-fukuroi/index.html",
+    "blog/20260727-ihin-seiri-jikka/index.html",
+    "blog/20260806-tedori-de-kangaeru/index.html",
+    "blog/20260720-koteishisanzei-tsuchisho-mikata/index.html",
+    "blog/20261219-fukuroi-ukari-iju-akiya-reform/index.html",
+    "blog/20260728-akiya-kusa-ekkyo/index.html",
+    "karte/cases/index.html"
+  ];
+  for (const page of pages) {
+    const source = fs.readFileSync(path.join(__dirname, '..', page), 'utf8');
+    const links = [...source.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)]
+      .filter(([, , label]) => /^(?:ふじがおか実家)?(?:カルテを)?(?:申し込む|頼む)$/.test(label.trim()));
+    assert.ok(links.length >= 2, page);
+    for (const [, href] of links) {
+      const url = new URL(href.replaceAll('&amp;', '&'), 'https://fudosan.atawi.link/' + page);
+      assert.equal(url.origin + url.pathname + url.hash, 'https://fudosan.atawi.link/karte/#unifiedApply', page);
+      if (url.searchParams.get('utm_source') === 'blog') assert.ok(url.searchParams.get('utm_content'), page);
+    }
+  }
+});
