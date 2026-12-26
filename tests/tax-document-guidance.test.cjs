@@ -35,7 +35,7 @@ test('tax article separates land identifiers from application requirements and k
   assert.ok(cta, 'existing final CTA');
   for (const text of ['カルテの申込みには', '市町・町名に加えて番地・地番と連絡先が必要', '課税明細書の土地欄や登記書類で確認']) assert.ok(cta.includes(text), text);
   for (const href of [
-    `https://fudosan.atawi.link/karte/?utm_source=blog&utm_medium=internal&utm_campaign=common_cta&utm_content=20260720-koteishisanzei-tsuchisho-mikata`,
+    `https://fudosan.atawi.link/karte/?utm_source=blog&utm_medium=internal&utm_campaign=common_cta&utm_content=20260720-koteishisanzei-tsuchisho-mikata#unifiedApply`,
     'https://line.me/R/ti/p/%40531nwfsc'
   ]) assert.ok(cta.includes(`href="${href}"`), href);
   assert.ok(cta.includes('通知書の読み方は、手元の書類だけでも相談できます。'), 'general document consultation remains');
