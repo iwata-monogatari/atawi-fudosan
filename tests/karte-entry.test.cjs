@@ -12,6 +12,13 @@ test('Karte entry links reach the form directly without skipping required fields
     assert.ok(link.includes('data-stage="cta_click"'));
   }
   assert.match(html, /id="addressDetail" required/);
+  const field = html.match(/<input[^>]*id="addressDetail"[^>]*>/)[0];
+  assert.match(field, /aria-describedby="addressDetailExample addressDetailHelp addressDetailError"/);
+  assert.match(field, /autocomplete="street-address"/);
+  const example = html.indexOf('id="addressDetailExample"');
+  assert.ok(example > html.indexOf('id="addressDetail"'));
+  assert.ok(example < html.indexOf('id="addressDetailHelp"'));
+  assert.match(html, /id="addressDetailExample">入力例：町名は「見付」、番地・地番は「123番4」と分けて入力してください。<\/p>/);
 });
 
 test('Karte step changes exclude same-panel validation and hidden autofill', () => {
@@ -89,6 +96,45 @@ test('Ward alone focuses town, corrected town keeps the lot, incomplete lots sti
     assert.match(field('addressDetailError').textContent,/番地・地番/);
   }
   assert.equal(requests,0);
+});
+
+test('Karte explains repeated town in lot only when the remainder is valid and never rewrites', async () => {
+  const fields = {};
+  let focused, requests = 0;
+  const events = [];
+  function field(id) {
+    return fields[id] ||= {value:'', style:{}, classList:{add(){},remove(){}},
+      focus(){focused=id;}, setAttribute(){}, removeAttribute(){}};
+  }
+  const ctx = vm.createContext({
+    window:{}, document:{getElementById:field,querySelector:()=>({value:'email'})},
+    trackEvent(...args){ events.push(args); }, isSupportedCity:()=>true,
+    fetch(){requests++;throw new Error('No network expected');}
+  });
+  vm.runInContext(fs.readFileSync(path.join(__dirname,'../assets/property-address.js'),'utf8'),ctx);
+  for (const start of ['function setFieldError(', 'function clearFieldError(', 'async function submitUnifiedKarte(']) {
+    const index=html.indexOf(start);
+    assert.ok(index>=0);
+    vm.runInContext(html.slice(index,html.indexOf('\n}',index)+2),ctx);
+  }
+  field('city').value='磐田市';
+  field('town').value='見付';
+  for (const [value, repeated] of [
+    ['見付123番4',true], ['見付 １２３－４',true],
+    ['見付1丁目',false], ['見付',false], ['見付不明',false],
+    ['中泉123番4',false], ['見付字東新町123番4',false], ['',false]
+  ]) {
+    field('addressDetail').value=value;
+    focused='';
+    await ctx.submitUnifiedKarte({preventDefault(){}});
+    assert.equal(focused,'addressDetail');
+    assert.equal(field('town').value,'見付');
+    assert.equal(field('addressDetail').value,value);
+    assert.equal(field('addressDetailError').textContent.startsWith('町名まで入力されています。'),repeated,value);
+    assert.match(field('addressDetailError').textContent,/番地・地番/);
+  }
+  assert.equal(requests,0);
+  assert.ok(events.every(e=>e.length===1 && e[0]==='form_error_address_detail'));
 });
 
 test('Karte final step shows the same fees and timing in place without leaving the form', () => {
