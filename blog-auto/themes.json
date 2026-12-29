@@ -1857,6 +1857,52 @@
         "sub": "森町城下・4キロワットで9万円、申請は3月31日まで"
       },
       "published_slug": "20261229-morimachi-shiroshita-taiyo-chikudenchi"
+    },
+    {
+      "id": "iwata-kamada-kanshin-breaker",
+      "status": "published",
+      "district": "鎌田",
+      "title_hint": "感震ブレーカーの補助は設置費の2分の1・最大3万円──6万円で上限、申請は工事の前【磐田市鎌田】",
+      "angle": "磐田市鎌田の実家に感震ブレーカーを付ける。補助は設置費の2分の1で上限3万円、6万円で上限、対象は分電盤タイプのみ、申請は工事前。",
+      "check_words": [
+        "鎌田",
+        "感震ブレーカー",
+        "3万円",
+        "2分の1"
+      ],
+      "sources": [
+        "磐田市感震ブレーカー設置事業費補助金Q&A",
+        "鎌田神明宮"
+      ],
+      "cover": {
+        "line1": "感震ブレーカーの補助、",
+        "line2": "設置費の2分の1で最大3万円。",
+        "sub": "磐田市鎌田・6万円で上限、申請は工事の前"
+      },
+      "published_slug": "20261230-iwata-kamada-kanshin-breaker"
+    },
+    {
+      "id": "morimachi-mikura-taishin-kaishu",
+      "status": "published",
+      "district": "三倉",
+      "title_hint": "旧耐震の実家を補強する補助は上限120万円──壊す補助40万円との差80万円【森町三倉】",
+      "angle": "森町三倉で旧耐震木造の実家を補強する。改修補助は上限120万円、除却は23％上限40万円、差は80万円。",
+      "check_words": [
+        "三倉",
+        "耐震改修",
+        "120万円",
+        "40万円"
+      ],
+      "sources": [
+        "広報もりまち住まいの耐震化",
+        "三倉"
+      ],
+      "cover": {
+        "line1": "旧耐震の実家の補強、",
+        "line2": "補助は上限120万円。",
+        "sub": "森町三倉・壊す補助40万円との差80万円"
+      },
+      "published_slug": "20261230-morimachi-mikura-taishin-kaishu"
     }
   ]
 }
