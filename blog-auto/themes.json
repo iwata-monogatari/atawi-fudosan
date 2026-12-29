@@ -1811,6 +1811,52 @@
         "sub": "森町中川・延長10メートルで31万5千円"
       },
       "published_slug": "20261228-morimachi-nakagawa-block-bei"
+    },
+    {
+      "id": "iwata-kaketsuka-taishin-hokyo",
+      "status": "published",
+      "district": "掛塚",
+      "title_hint": "旧耐震の実家を補強する補助は工事費の80％・最大110万円──世帯と評点で上限が30万円変わる【磐田市掛塚】",
+      "angle": "磐田市掛塚で旧耐震木造の実家を補強する。補助は工事費の80％で上限80万から110万円、世帯と評点で変わる。",
+      "check_words": [
+        "掛塚",
+        "耐震補強",
+        "110万円",
+        "80％"
+      ],
+      "sources": [
+        "磐田市建築物等耐震改修促進事業費補助金交付要綱",
+        "掛塚町"
+      ],
+      "cover": {
+        "line1": "旧耐震の実家の補強、",
+        "line2": "補助は最大110万円。",
+        "sub": "磐田市掛塚・工事費の80％、世帯と評点で上限が変わる"
+      },
+      "published_slug": "20261229-iwata-kaketsuka-taishin-hokyo"
+    },
+    {
+      "id": "morimachi-shiroshita-taiyo-chikudenchi",
+      "status": "published",
+      "district": "城下",
+      "title_hint": "太陽光と蓄電池の補助は合わせて最大10万円──4キロワットで4万円、申請は3月31日まで92日【森町城下】",
+      "angle": "森町城下の実家に太陽光と蓄電池を付ける。太陽光1キロワット1万円上限5万円、蓄電池5万円で最大10万円、申請は3月31日まで。",
+      "check_words": [
+        "城下",
+        "太陽光",
+        "蓄電池",
+        "10万円"
+      ],
+      "sources": [
+        "森町新エネルギー機器等導入事業費補助金申請手引",
+        "秋葉信仰と街道"
+      ],
+      "cover": {
+        "line1": "太陽光と蓄電池、",
+        "line2": "補助は最大10万円。",
+        "sub": "森町城下・4キロワットで9万円、申請は3月31日まで"
+      },
+      "published_slug": "20261229-morimachi-shiroshita-taiyo-chikudenchi"
     }
   ]
 }
