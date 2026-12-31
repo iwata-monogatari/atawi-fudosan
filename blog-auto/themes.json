@@ -1903,6 +1903,52 @@
         "sub": "森町三倉・壊す補助40万円との差80万円"
       },
       "published_slug": "20261230-morimachi-mikura-taishin-kaishu"
+    },
+    {
+      "id": "fukuroi-kuno-ev-cogeneration",
+      "status": "published",
+      "district": "久能",
+      "title_hint": "集合住宅用EV充電器の補助は上限5万円、コージェネは6万円──国の補助が先、個人は自ら住む家だけ【袋井市久能】",
+      "angle": "袋井市久能で集合住宅用EV充電器と家庭用コージェネレーションの補助を使う。2分の1以内で上限5万円・6万円、EV充電器は国の補助が前提、個人は自ら住む住宅だけ。",
+      "check_words": [
+        "久能",
+        "EV充電器",
+        "5万円",
+        "コージェネレーション"
+      ],
+      "sources": [
+        "袋井市ゼロカーボンシティふくろい推進事業補助金のご案内",
+        "久能"
+      ],
+      "cover": {
+        "line1": "EV充電器の補助は上限5万円、",
+        "line2": "コージェネは6万円。",
+        "sub": "袋井市久能・国の補助が先、個人は自ら住む家だけ"
+      },
+      "published_slug": "20261231-fukuroi-kuno-ev-cogeneration"
+    },
+    {
+      "id": "morimachi-amagata-kanshin-breaker",
+      "status": "published",
+      "district": "天方",
+      "title_hint": "感震ブレーカーの補助は設置費の2分の1・最大2万円──4万円で上限、磐田市との差1万円【森町天方】",
+      "angle": "森町天方の実家に感震ブレーカーを付ける。補助は設置費の2分の1で上限2万円、4万円で上限、磐田市上限3万円との差1万円。",
+      "check_words": [
+        "天方",
+        "感震ブレーカー",
+        "2万円",
+        "2分の1"
+      ],
+      "sources": [
+        "森町感震ブレーカー設置費の補助について",
+        "天方"
+      ],
+      "cover": {
+        "line1": "感震ブレーカーの補助、",
+        "line2": "設置費の2分の1で最大2万円。",
+        "sub": "森町天方・4万円で上限、申請は設置の前"
+      },
+      "published_slug": "20261231-morimachi-amagata-kanshin-breaker"
     }
   ]
 }
