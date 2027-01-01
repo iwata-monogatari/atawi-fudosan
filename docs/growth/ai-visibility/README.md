@@ -58,3 +58,4 @@
 - 2026-10-13 定期実行（初回翌日のため日付をずらした）。Google AIモード Q3 で初めて社名が出た（引用は co.jp と fujigaoka-service.info）。Q1・Q4 は1位。Q2・Q5 は未出現のまま。Bing は Copilot 回答なしだが Q3 で atawi.link/areas/iwata/oyaga-shisetsu/ が1位。詳細は `2026-10-13.md`。
 - 2026-11-01 定期実行。Bing Q4 で初めて Copilot 回答が出て atawi.link/areas/iwata/ を「ふじがおか実家カルテ」として引用。Bing Q2 で /areas/fukuroi/ がオーガニック1位、Q1 地図枠は1番目に上がった。Google AI は Q1・Q3・Q4 で社名ありを維持、Q2・Q5 は3回連続で未出現。詳細は `2026-11-01.md`。
 - 2026-12-01 定期実行。Google AI は Q1 で冒頭ハイライト付きの1位（引用 co.jp/blog）だが、Q3・Q4 は社名が消え、Q2・Q5 は4回連続未出現。Bing は /areas/fukuroi/（Q2）と /areas/iwata/oyaga-shisetsu/（Q3）が1位から圏外へ、Q1 地図枠は2番目に後退、Q4 の Copilot 回答は出ず。新たに /results が Bing Q1 で2位。詳細は `2026-12-01.md`。
+- 2027-01-01 定期実行。Bing Q2 で初めて Copilot 回答が出て atawi.link の袋井2ページが引用元になり、オーガニックも1・2位（前回圏外）。Google AI は Q1 の1位を維持、Q4 で社名が復活（例示の2番目）、Q3 は社名なしだが co.jp 記事の引用カードが画面に出た。Q2・Q5 は5回連続で未出現。一方 Bing Q1 の地図枠から自社が初めて消えた。詳細は `2027-01-01.md`。
